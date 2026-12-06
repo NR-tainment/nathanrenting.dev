@@ -62,8 +62,8 @@ const nl: ProjectsDict = {
     audiolaunch:
       "Open test op Google Play, iedereen kan meedoen. De website staat live.",
     echo: "Leest mijn mail en LinkedIn door en zet antwoorden klaar. Verstuurt niets zonder mijn akkoord. Alleen voor mezelf.",
-    scalo: "Zangbereiktest. Open test op Google Play.",
-    sssst: "Interne test op Google Play.",
+    scalo: "Zangbereiktest. Te downloaden op Google Play, nog in beta.",
+    sssst: "Knikkerdoolhof. Te downloaden op Google Play, nog in beta.",
     hitmaker: "Draait alleen lokaal, nog niet gepubliceerd.",
   },
   numbers: {
@@ -93,12 +93,12 @@ const nl: ProjectsDict = {
       labsInstalls: {
         label: "Android-labs: nieuwe installaties per maand (alle acht labs samen)",
         method:
-          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. November loopt tot en met 18 november. Op 18 november stonden de labs op 969 toestellen.",
+          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. Op 2 december stonden de labs op 1.243 toestellen.",
       },
       audiolaunchInstalls: {
         label: "Audio-Launch: nieuwe installaties per maand (open test)",
         method:
-          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. November loopt tot en met 18 november. Op 18 november stond de app op 271 toestellen.",
+          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. Op 2 december stond de app op 298 toestellen.",
       },
       npmMcp: {
         label: "npm: downloads van @audiolabtools/mcp-server per maand",
@@ -112,7 +112,7 @@ const nl: ProjectsDict = {
       },
     },
     omitted:
-      "Bewust niet getoond: cijfers van de games (te klein, of alleen een interne test), van HearLab en ECHO (intern) en oudere retentiecijfers van Audio-Launch.",
+      "Bewust niet getoond: cijfers van de games (nog te klein), van HearLab en ECHO (intern) en oudere retentiecijfers van Audio-Launch.",
   },
 };
 

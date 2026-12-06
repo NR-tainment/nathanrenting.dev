@@ -8,7 +8,7 @@ const de: AiAgentsDict = {
   },
   eyebrow: "Leistung · KI-Automatisierung",
   h1Lead: "KI-Automatisierung mit Agenten. ",
-  h1Accent: "Mit einem Menschen, der zustimmt",
+  h1Accent: "Mit menschlicher Freigabe",
   h1Tail: ".",
   intro:
     "Ich automatisiere Prozesse mit KI-Agenten, zusammen mit einem KI-Coding-Assistenten (Claude Code). Ich lege fest, was gebaut wird, lese und teste, was zurückkommt, und sorge dafür, dass es für die Menschen funktioniert, die damit arbeiten müssen. Ohne diesen Assistenten schreibe ich selbst keinen Code. Verfügbar 2-3 Tage pro Woche, aus Eindhoven.",
@@ -62,19 +62,19 @@ const de: AiAgentsDict = {
         body: "In der EU, wo es geht: Supabase in Frankfurt, Sentry EU.",
       },
       {
-        label: "Nicht",
-        body: "Kein Agent, der selbstständig mailt, bezahlt oder verschickt, ohne dass ein Mensch zustimmt.",
+        label: "Tabu",
+        body: "Kein Agent, der selbstständig mailt, bezahlt oder verschickt, ohne dass ein Mensch freigibt.",
       },
     ],
   },
   proof: {
     heading: "Beispiel: ECHO",
     marginNote: "(live zu sehen in einem Call)",
-    p1: "Ich nutze selbst jeden Tag einen Agenten. ECHO liest meine Mails und LinkedIn und bereitet Antworten vor. Er verschickt nichts ohne meine Zustimmung. Gebaut mit Claude Code, nur für mich.",
+    p1: "Ich nutze selbst jeden Tag einen Agenten. ECHO liest meine Mails und LinkedIn und bereitet Antworten vor. Er verschickt nichts ohne meine Freigabe. Gebaut mit Claude Code, nur für mich.",
     p2Before: "Was ECHO mir für die Kundenarbeit beigebracht hat: ",
-    p2Highlight: "Ein Agent ist erst nützlich, wenn du dich traust, ihm zu vertrauen",
+    p2Highlight: "Ein Agent ist erst nützlich, wenn du ihm wirklich vertrauen kannst",
     p2After:
-      ". Deshalb baue ich immer einen Moment ein, an dem ein Mensch mitschaut, und teste mit echten Beispielen, bevor etwas in Gebrauch geht.",
+      ". Deshalb baue ich immer einen Punkt ein, an dem ein Mensch draufschaut, und teste mit echten Beispielen, bevor etwas in Betrieb geht.",
     link: "→ Status von ECHO und meinen anderen Apps ansehen",
   },
   forWho: {
@@ -100,7 +100,7 @@ const de: AiAgentsDict = {
     steps: [
       {
         strong: "Eine kurze Mail oder Nachricht.",
-        body: "Was das Problem ist, die grobe Form dessen, was du suchst, der Zeithorizont. Ein Absatz reicht.",
+        body: "Worum es geht, grob umrissen, was du suchst, und der Zeitrahmen. Ein Absatz reicht.",
       },
       {
         strong: "Ein Call von 30 Minuten.",
@@ -108,14 +108,14 @@ const de: AiAgentsDict = {
       },
       {
         strong: "Zuerst eine bezahlte Woche.",
-        body: "Für längere Aufträge: eine Woche Arbeit, um den Rhythmus zu prüfen, bevor wir weitermachen.",
+        body: "Für längere Aufträge: eine Woche Arbeit, um zu sehen, ob der Rhythmus passt, bevor wir weitermachen.",
       },
     ],
   },
   cta: {
     heading: "Bereit loszulegen?",
-    body: "Tarif, Verfügbarkeit und das Formular stehen auf der Hire-Seite. Verfügbar 2-3 Tage pro Woche, remote aus Eindhoven oder vor Ort in der Region. Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
-    link: "→ Zu /hire (Tarif + Kontakt)",
+    body: "Honorar, Verfügbarkeit und Kontaktformular findest du auf /hire. Verfügbar 2-3 Tage pro Woche, remote aus Eindhoven oder vor Ort in der Region. Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
+    link: "→ Zu /hire (Honorar + Kontakt)",
   },
 };
 

@@ -71,8 +71,8 @@ export const GROUPS: { key: "audiolab" | "labs" | "audiolaunch" | "echo" | "game
   {
     key: "games",
     apps: [
-      { key: "scalo", name: "Scalo", status: "beta" },
-      { key: "sssst", name: "Sssst", status: "intern" },
+      { key: "scalo", name: "Scalo", status: "beta", url: play("com.nrtainment.games.scalo") },
+      { key: "sssst", name: "Sssst", status: "beta", url: play("com.nrtainment.games.sssst") },
       { key: "hitmaker", name: "Hitmaker", status: "intern" },
     ],
   },
@@ -129,24 +129,24 @@ export const NUMBERS: NumberRow[] = [
   {
     key: "labsInstalls",
     source: "Google Play Console",
-    asOf: "2026-11-18",
+    asOf: "2026-12-02",
     series: [
       { period: "2026-08", value: 9 },
       { period: "2026-09", value: 273 },
       { period: "2026-10", value: 821 },
-      { period: "2026-11", value: 647, partial: true },
+      { period: "2026-11", value: 1088 },
     ],
   },
   {
     key: "audiolaunchInstalls",
     source: "Google Play Console",
-    asOf: "2026-11-18",
+    asOf: "2026-12-02",
     series: [
       { period: "2026-07", value: 40 },
       { period: "2026-08", value: 203 },
       { period: "2026-09", value: 382 },
       { period: "2026-10", value: 236 },
-      { period: "2026-11", value: 203, partial: true },
+      { period: "2026-11", value: 322 },
     ],
   },
   {

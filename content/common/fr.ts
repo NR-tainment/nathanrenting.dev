@@ -1,6 +1,6 @@
 import type { CommonDict } from "./types";
 
-// FR chrome — needed now so the nav/footer/switcher render in French on /fr.
+// FR chrome: needed now so the nav/footer/switcher render in French on /fr.
 const fr: CommonDict = {
   nav: {
     home: "Accueil",
@@ -13,7 +13,7 @@ const fr: CommonDict = {
     inhuur: "Me recruter",
     kvkLabel: "KvK",
     vatLabel: "N° TVA",
-    builtWith: "Construit avec Claude Code. Next.js, café. Source sur ",
+    builtWith: "Construit avec Claude Code. Next.js, café. Code source sur ",
     sourceLinkLabel: "github.com/NR-tainment",
     builtWithSuffix: ".",
   },

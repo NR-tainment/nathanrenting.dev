@@ -16,8 +16,8 @@ const de: HomeDict = {
     intro:
       "Ich baue mit einem KI-Coding-Assistenten (Claude Code). Ich lege fest, was gebaut wird, lese, was zurückkommt, und teste es. Ohne diesen Assistenten schreibe ich selbst keinen Code. So entstand AudioLab.tools, ein unabhängiges Audiolabor mit Accounts, einer API und einem MCP-Server, dazu Android-Apps auf Google Play.",
     ctaPrimary: "Sieh dir an, was läuft →",
-    ctaSecondary: "Engagiere mich",
-    marginNote: "(Status und Zahlen stehen auf der Arbeitsseite)",
+    ctaSecondary: "Mich buchen",
+    marginNote: "(Status und Zahlen stehen auf der Projektseite)",
   },
   work: {
     heading: "Was läuft",
@@ -29,7 +29,7 @@ const de: HomeDict = {
       href: "/projects#audiolab",
       title: "AudioLab.tools",
       oneLiner:
-        "Unabhängiges Audiolabor. Kostenlose Checks im Browser, eine API, ein MCP-Server und Pakete auf npm und PyPI. Misst, was eine Aufnahme zeigt und ob sie deiner Spezifikation entspricht.",
+        "Unabhängiges Audiolabor. Kostenlose Checks im Browser, eine API, ein MCP-Server und Pakete auf npm und PyPI. Misst, was in einer Aufnahme steckt und ob sie deiner Spezifikation entspricht.",
       tags: ["Browser-Labs", "API", "MCP"],
       status: "Live",
       externalUrl: "https://audiolab.tools",
@@ -38,7 +38,7 @@ const de: HomeDict = {
       href: "/projects#labs",
       title: "Android-Labs",
       oneLiner:
-        "Mess-Apps von AudioLab auf Google Play. LevelLab, RoomLab, NoiseLab und TuneLab sind live und in Entwicklung; MicLab, SignalLab und SkillLab sind live, aber pausiert.",
+        "Mess-Apps von AudioLab auf Google Play. LevelLab, RoomLab, NoiseLab und TuneLab sind live und werden weiterentwickelt; MicLab, SignalLab und SkillLab sind live, aber pausiert.",
       tags: ["Android", "Google Play"],
       status: "Live",
     },
@@ -55,7 +55,7 @@ const de: HomeDict = {
       href: "/projects#echo",
       title: "ECHO",
       oneLiner:
-        "Mein eigener Agent. Liest meine Mails und LinkedIn und bereitet Antworten vor. Verschickt nichts ohne meine Zustimmung.",
+        "Mein eigener Agent. Liest meine Mails und LinkedIn und bereitet Antworten vor. Verschickt nichts ohne meine Freigabe.",
       tags: ["Agenten", "MCP"],
       status: "Intern",
     },
@@ -63,16 +63,16 @@ const de: HomeDict = {
       href: "/projects#games",
       title: "Spiele",
       oneLiner:
-        "Scalo (Stimmumfang-Test, offener Test auf Google Play), Sssst (interner Test) und Hitmaker (noch nicht veröffentlicht).",
+        "Scalo (Stimmumfang-Test) und Sssst (Murmel-Labyrinth) gibt es als Beta auf Google Play. Hitmaker ist noch nicht veröffentlicht.",
       tags: ["Android", "Spiele"],
-      status: "Beta · Intern",
+      status: "Beta",
     },
   },
   bring: {
     heading: "Wie ich arbeite",
     highlight: "Ehrlich vorweg",
     body:
-      ": Ich baue mit Claude Code, und das sage ich lieber gleich dazu. Meine Arbeit steckt in dem, was drumherum passieren muss: festlegen, was gebaut wird, lesen und testen, was zurückkommt, und dafür sorgen, dass es für die Menschen funktioniert, die damit arbeiten müssen. Technik für Leute erklären, die keine Techniker sind, habe ich in Jahren im IT- und Cloud-Support gelernt. Audio kenne ich aus gut zehn Jahren Musikproduktion.",
+      ": Ich baue mit Claude Code, und das sage ich lieber gleich dazu. Meine Arbeit steckt in dem, was drumherum passieren muss: festlegen, was gebaut wird, lesen und testen, was zurückkommt, und dafür sorgen, dass es für die Menschen funktioniert, die damit arbeiten müssen. Technik für Leute erklären, die keine Techniker sind, habe ich in meinen Jahren im IT- und Cloud-Support gelernt. Audio kenne ich aus gut zehn Jahren Musikproduktion.",
   },
   faqHeading: "Häufig gestellte Fragen",
   faq: [
@@ -94,17 +94,17 @@ const de: HomeDict = {
     },
     {
       q: "Wie steht es um Nathans Apps?",
-      a: "Auf der Arbeitsseite stehen pro App der echte Status (live, Beta, intern oder pausiert) und die Nutzungszahlen, jeweils mit Quelle und Datum.",
+      a: "Auf der Projektseite stehen pro App der echte Status (live, Beta, intern oder pausiert) und die Nutzungszahlen, jeweils mit Quelle und Datum.",
     },
     {
-      q: "Was kostet es, Nathan zu engagieren?",
-      a: "Richtwert €110-130 pro Stunde. Projektpreise halte ich verhandelbar, abhängig von Umfang und Dauer.",
+      q: "Was kostet eine Zusammenarbeit mit Nathan?",
+      a: "Richtwert €110-130 pro Stunde. Projektpreise sind verhandelbar, je nach Umfang und Dauer.",
     },
   ],
   cta: {
     body:
       "Offen für freiberufliche Aufträge, 2-3 Tage pro Woche. Remote aus Eindhoven oder vor Ort in der Region. Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
-    link: "→ Wie du mich engagierst",
+    link: "→ So kannst du mich buchen",
   },
 };
 

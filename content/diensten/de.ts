@@ -8,7 +8,7 @@ const de: DienstenDict = {
   },
   h1: "Leistungen",
   introBefore:
-    "Was ich freiberuflich mache, konkret. Pro Leistung eine Seite, damit du schnell siehst, ob es passt. Für Ablauf und Tarif: siehe ",
+    "Was ich freiberuflich mache, konkret. Pro Leistung eine Seite, damit du schnell siehst, ob es passt. Für Ablauf und Honorar: siehe ",
   introLinkLabel: "/hire",
   introAfter: ". Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
   responseTime: "Antwort innerhalb von 2 Werktagen.",
@@ -18,7 +18,7 @@ const de: DienstenDict = {
       href: "/diensten/ai-agents-bouwen-nederland",
       title: "KI-Automatisierung mit Agenten",
       oneLiner:
-        "Einen Prozess, der heute Handarbeit ist, mit einem Agenten laufen lassen: Mails, Leads, Berichte. Gebaut mit Claude Code, von mir getestet. Ein Mensch stimmt zu, bevor etwas rausgeht.",
+        "Einen Prozess, der heute noch von Hand läuft, einem Agenten übergeben: Mails, Leads, Berichte. Gebaut mit Claude Code, von mir getestet. Ein Mensch gibt frei, bevor etwas rausgeht.",
       deliverable: "1-4 Wochen · pro Prozess",
       tags: ["KI-Agenten", "Automatisierung", "MCP"],
     },
@@ -35,7 +35,7 @@ const de: DienstenDict = {
       href: "/hire?topic=audio",
       title: "Sprach- und Audioqualität messen",
       oneLiner:
-        "Für Voice-Agenten, Callcenter und Podcasts: erst messen, was das Audio zeigt, bevor du dem Modell die Schuld gibst. Mit AudioLab.tools.",
+        "Für Voice-Agenten, Callcenter und Podcasts: erst messen, was im Audio steckt, bevor du dem Modell die Schuld gibst. Mit AudioLab.tools.",
       deliverable: "Festpreis pro Audit",
       tags: ["Voice AI", "Audio", "QA"],
       wip: true,
@@ -52,7 +52,7 @@ const de: DienstenDict = {
   ],
   wipBadgeLabel: "Anfragen →",
   outro:
-    "Eine Leistung hat eine ausgearbeitete Seite. Passt etwas? Mail oder Anruf über /hire. Ein Gespräch ist immer schneller.",
+    "Eine Leistung hat eine eigene Detailseite. Passt etwas? Mail oder Anruf über /hire. Ein Gespräch ist immer schneller.",
 };
 
 export default de;

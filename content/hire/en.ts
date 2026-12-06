@@ -4,29 +4,29 @@ const en: HireDict = {
   meta: {
     title: "Hire me",
     description:
-      "Freelance (ZZP) hire via sole proprietorship, 2-3 days/week, €110-130/hr. AI automation with agents and measuring speech and audio quality. Also open to a full-time role.",
+      "Freelance (ZZP) through my sole proprietorship, 2-3 days a week, €110-130/hr. AI automation with agents, and speech and audio quality measurement. Also open to a full-time role.",
   },
   h1: "Hire me",
-  availability: "Available · 2-3 days per week · open to full-time",
+  availability: "Available · 2-3 days a week · open to full-time roles",
   what: {
     heading: "What I do for clients",
-    lead: "Work where the team is small, or where the team is basically just you. I build with an AI coding assistant (Claude Code): I decide what gets built, read and test what comes back and make sure it works. Without that assistant I don't write code myself. What I help you with:",
+    lead: "Work for small teams, or teams that are basically just you. I build with an AI coding assistant (Claude Code): I decide what gets built, read and test what comes back, and make sure it works. I don't write code without that assistant. What I can help with:",
     bullets: [
       {
         strong: "Automating a process with AI agents.",
-        body: "Email, leads, reports, integrations via MCP. Set up so a person approves before anything goes out.",
+        body: "Email, leads, reports, integrations via MCP. Set up so that a person approves before anything goes out.",
       },
       {
         strong: "Claude Code in your team.",
-        body: "Showing how to build with a coding assistant, what you do and don't leave to it and how you check what comes back.",
+        body: "Showing how to build with a coding assistant: what to leave to it and what not, and how to check what comes back.",
       },
       {
         strong: "Measuring speech and audio quality.",
-        body: "For voice agents, call centers and podcasts: loudness, clipping, noise, dropouts and what a phone codec does to speech. With AudioLab.tools, and with more than ten years of music production as my ear.",
+        body: "For voice agents, call centers and podcasts: loudness, clipping, noise, dropouts and what a phone codec does to speech. With AudioLab.tools, and an ear trained by more than ten years of music production.",
       },
       {
         strong: "Explaining tech.",
-        body: "To people who aren't technical. I learned that in years of IT and cloud support.",
+        body: "To people who aren't technical. Years of IT and cloud support taught me how.",
       },
     ],
   },
@@ -36,16 +36,16 @@ const en: HireDict = {
     rows: [
       {
         label: "Availability",
-        body: "2-3 days per week. A slot is currently open.",
+        body: "2-3 days a week. I currently have an opening.",
       },
       {
         label: "Rate",
         highlight: "€110-130/hr freelance",
-        body: ". Longer engagements negotiable with a discount.",
+        body: ". Discount negotiable for longer engagements.",
       },
       {
         label: "Engagement model",
-        body: "Freelance (ZZP) hire via my sole proprietorship. NL invoices with VAT. I'm also open to a full-time role at the right team.",
+        body: "Freelance (ZZP) through my sole proprietorship. Dutch invoices with VAT. I'm also open to a full-time role with the right team.",
       },
       {
         label: "Location",
@@ -53,11 +53,11 @@ const en: HireDict = {
       },
       {
         label: "How I build",
-        body: "With Claude Code. I decide what gets built, read and test what comes back. Without that assistant I don't write code myself.",
+        body: "With Claude Code. I decide what gets built, read and test what comes back. I don't write code without that assistant.",
       },
       {
         label: "What I don't do",
-        body: "Jobs where you're looking for someone who writes code on their own, without an assistant. Generic CMS builds.",
+        body: "Jobs that need someone who writes code on their own, without an assistant. Generic CMS builds.",
       },
     ],
   },
@@ -70,17 +70,17 @@ const en: HireDict = {
       },
       {
         strong: "Short call (~30 min).",
-        body: "If it clicks, we scope it. If it doesn't, I'll say so too.",
+        body: "If it clicks, we scope it. If it doesn't, I'll tell you that too.",
       },
       {
         strong: "One paid week first.",
-        body: "For longer engagements: one week of work to check the rhythm before we commit further.",
+        body: "For longer engagements: one week of work to see how we work together before committing further.",
       },
     ],
   },
   contact: {
     heading: "Drop me a line",
-    body: "One paragraph is enough. What the problem is, the rough shape of what you're after, your timeline. I usually reply within one working day.",
+    body: "One paragraph is enough. What the problem is, the rough shape of what you're after, your timeline. I usually reply within one business day.",
     marginNote: "(everything above is how I work. no sales pitch)",
   },
   form: {
@@ -89,18 +89,18 @@ const en: HireDict = {
     emailLabel: "email",
     emailPlaceholder: "so I can reply",
     messageLabel: "what you need",
-    messagePlaceholder: "short: what the problem is, rough shape of what you're after, timeline...",
-    honeypot: "Website (leave empty)",
+    messagePlaceholder: "briefly: the problem, the rough shape of what you're after, your timeline...",
+    honeypot: "Website (leave blank)",
     submit: "send →",
     submitting: "sending...",
     altMail: "or email",
     altMailLink: "directly",
     successTitle: "✓ received",
-    successBody: "I usually reply within one working day.",
+    successBody: "I usually reply within one business day.",
     urgent: "If it's urgent:",
     errorMail: "Or email directly:",
     errors: {
-      rateLimited: "Too many attempts. Wait a moment and try again.",
+      rateLimited: "Too many attempts. Please wait a moment and try again.",
       invalid: "Please check your name, email and message (at least 10 characters).",
       failed: "Sending failed.",
     },

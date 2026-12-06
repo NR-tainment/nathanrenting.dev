@@ -1,6 +1,6 @@
 import type { CommonDict } from "./types";
 
-// EN chrome — needed now so the nav/footer/switcher render in English on /en.
+// EN chrome: needed now so the nav/footer/switcher render in English on /en.
 const en: CommonDict = {
   nav: {
     home: "Home",

@@ -4,23 +4,23 @@ const en: AiAgentsDict = {
   meta: {
     title: "AI automation with agents · freelance, Eindhoven and EU remote",
     description:
-      "Automating a process with AI agents: email, leads, reports, integrations via MCP. Built with Claude Code, tested and explained by Nathan Renting. Freelance (ZZP) hire, Eindhoven and EU remote.",
+      "Automating a process with AI agents: email, leads, reports, integrations via MCP. Built with Claude Code, tested and explained by Nathan Renting. Freelance (ZZP), Eindhoven and remote across the EU.",
   },
   eyebrow: "Service · AI automation",
   h1Lead: "AI automation with agents. ",
-  h1Accent: "With a person who approves",
+  h1Accent: "With a person who signs off",
   h1Tail: ".",
   intro:
-    "I automate processes with AI agents, together with an AI coding assistant (Claude Code). I decide what gets built, read and test what comes back and make sure it works for the people who have to use it. Without that assistant I don't write code myself. Available 2-3 days per week, from Eindhoven.",
+    "I automate processes with AI agents, together with an AI coding assistant (Claude Code). I decide what gets built, read and test what comes back, and make sure it works for the people who have to use it. I don't write code without that assistant. Available 2-3 days a week, based in Eindhoven.",
   ctaPrimary: "Book a call →",
-  ctaSecondary: "See ECHO, my own agent",
+  ctaSecondary: "See ECHO, my personal agent",
   help: {
     heading: "What I help with",
     lead: "The kind of work where an agent really saves time:",
     bullets: [
       {
         strong: "Email and messages.",
-        body: "Reading through incoming email, sorting it and drafting a reply. You read it and press send yourself.",
+        body: "Reading and sorting incoming email and drafting a reply. You review it and hit send yourself.",
       },
       {
         strong: "Leads and follow-up.",
@@ -28,7 +28,7 @@ const en: AiAgentsDict = {
       },
       {
         strong: "Reports.",
-        body: "Pulling numbers from a few systems into a fixed overview, with the source alongside.",
+        body: "Pulling numbers from a few systems into a standard overview, with the source shown alongside.",
       },
       {
         strong: "Integrations via MCP.",
@@ -36,14 +36,14 @@ const en: AiAgentsDict = {
       },
       {
         strong: "Claude Code in your team.",
-        body: "Showing how to build with a coding assistant, what you leave to it and how you check what comes back.",
+        body: "Showing how to build with a coding assistant, what to leave to it and how to check what comes back.",
       },
     ],
   },
   stack: {
     heading: "What I work with",
-    leadHighlight: "The tools follow the problem",
-    leadAfter: ". This is what I use most:",
+    leadHighlight: "The problem decides the tools",
+    leadAfter: ". Here's what I use most:",
     rows: [
       {
         label: "Building",
@@ -55,26 +55,26 @@ const en: AiAgentsDict = {
       },
       {
         label: "Connecting",
-        body: "MCP, so an agent can work with existing systems instead of next to them.",
+        body: "MCP, so an agent can work inside existing systems instead of alongside them.",
       },
       {
         label: "Hosting",
         body: "In the EU where possible: Supabase in Frankfurt, Sentry EU.",
       },
       {
-        label: "Not",
-        body: "No agent that emails, pays or sends anything on its own without a person approving.",
+        label: "Never",
+        body: "An agent that emails, pays or sends anything on its own, without a person's approval.",
       },
     ],
   },
   proof: {
     heading: "Example: ECHO",
-    marginNote: "(you can see it live in a call)",
-    p1: "I use an agent myself every day. ECHO reads through my email and LinkedIn and drafts replies. It sends nothing without my approval. Built with Claude Code, only for me.",
+    marginNote: "(I can demo it live on a call)",
+    p1: "I use an agent myself every day. ECHO reads my email and LinkedIn and drafts replies. Nothing is sent without my approval. Built with Claude Code, for my use only.",
     p2Before: "What ECHO taught me for client work: ",
-    p2Highlight: "an agent is only useful if you dare to trust it",
+    p2Highlight: "an agent is only useful if you're willing to trust it",
     p2After:
-      ". That's why I always build in a moment where a person checks, and I test with real examples before anything goes into use.",
+      ". That's why I always build in a step where a person checks, and I test with real examples before anything goes into use.",
     link: "→ See the status of ECHO and my other apps",
   },
   forWho: {
@@ -85,12 +85,12 @@ const en: AiAgentsDict = {
         body: ": email, follow-up, reports. Work there's no team for.",
       },
       {
-        strong: "Teams that want to start with Claude Code",
-        body: " and want to see how that goes in practice, including where it goes wrong.",
+        strong: "Teams that want to get started with Claude Code",
+        body: " and see how it works in practice, including where it goes wrong.",
       },
       {
         strong: "Voice and speech teams",
-        body: " that want to know whether their problem is in the audio or in the model. That's what AudioLab.tools measures.",
+        body: " who want to know whether their problem is in the audio or in the model. That's what AudioLab.tools measures.",
       },
     ],
   },
@@ -100,22 +100,22 @@ const en: AiAgentsDict = {
     steps: [
       {
         strong: "A short email or message.",
-        body: "What the problem is, a rough shape of what you're after, your time horizon. One paragraph is enough.",
+        body: "What the problem is, the rough shape of what you're after, your timeline. One paragraph is enough.",
       },
       {
         strong: "A 30-minute call.",
-        body: "If it clicks, we scope it. If it doesn't, I'll tell you that too. I'll show ECHO live if you want.",
+        body: "If it clicks, we scope it. If it doesn't, I'll tell you that too. I'll demo ECHO live if you like.",
       },
       {
         strong: "One paid week first.",
-        body: "For longer jobs: one week of work to check the rhythm before we go further.",
+        body: "For longer projects: one week of work to see how we work together before going further.",
       },
     ],
   },
   cta: {
     heading: "Ready to start?",
-    body: "Rate, availability and the form are on the hire page. Available 2-3 days per week, remote from Eindhoven or on-site in the region. I'm also open to a full-time role at the right team.",
-    link: "→ To /hire (rate + contact)",
+    body: "Rate, availability and the contact form are on the hire page. Available 2-3 days a week, remote from Eindhoven or on-site in the region. I'm also open to a full-time role with the right team.",
+    link: "→ Go to /hire (rate + contact)",
   },
 };
 

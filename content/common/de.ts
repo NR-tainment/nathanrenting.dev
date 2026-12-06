@@ -1,10 +1,10 @@
 import type { CommonDict } from "./types";
 
-// DE chrome — needed now so the nav/footer/switcher render in German on /de.
+// DE chrome: needed now so the nav/footer/switcher render in German on /de.
 const de: CommonDict = {
   nav: {
     home: "Start",
-    work: "Arbeiten",
+    work: "Projekte",
     services: "Leistungen",
     about: "Über mich",
     hire: "Buchen",
@@ -13,16 +13,16 @@ const de: CommonDict = {
     inhuur: "Buchen",
     kvkLabel: "KvK-Nr.",
     vatLabel: "USt-IdNr.",
-    builtWith: "Gebaut mit Claude Code. Next.js, Kaffee. Source auf ",
+    builtWith: "Gebaut mit Claude Code. Next.js, Kaffee. Quellcode auf ",
     sourceLinkLabel: "github.com/NR-tainment",
     builtWithSuffix: ".",
   },
   switcher: {
     switchTo: {
-      nl: "Zu Niederländisch wechseln",
-      en: "Zu Englisch wechseln",
+      nl: "Auf Niederländisch wechseln",
+      en: "Auf Englisch wechseln",
       de: "Auf Deutsch wechseln",
-      fr: "Zu Französisch wechseln",
+      fr: "Auf Französisch wechseln",
     },
   },
 };

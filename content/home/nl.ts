@@ -63,9 +63,9 @@ const nl: HomeDict = {
       href: "/projects#games",
       title: "Games",
       oneLiner:
-        "Scalo (zangbereiktest, open test op Google Play), Sssst (interne test) en Hitmaker (nog niet gepubliceerd).",
+        "Scalo (zangbereiktest) en Sssst (knikkerdoolhof) zijn in beta te downloaden op Google Play. Hitmaker is nog niet gepubliceerd.",
       tags: ["Android", "Games"],
-      status: "Beta · intern",
+      status: "Beta",
     },
   },
   bring: {
