@@ -4,67 +4,66 @@ const fr: AboutDict = {
   meta: {
     title: "À propos",
     description:
-      "Nathan Renting : dev solo à Eindhoven. 12 ans d'expérience dans l'entertainment et la production audio, aujourd'hui concepteur de systèmes d'agents et de moteurs audio.",
+      "Nathan Renting, d'Eindhoven : automatisation IA avec des agents et mesure de la qualité de la voix et de l'audio. Fondateur d'AudioLab.tools. Construit avec Claude Code. Parcours en support IT et en production musicale.",
   },
   portraitAlt:
     "Portrait à la craie dessiné à la main de Nathan : buste chauve avec un casque cyan, sourire amical, petit gribouillis de waveform au-dessus de la tête.",
   h1: "À propos",
   intro: {
     lead1: "Nathan Renting (officiellement : Jonathan David Renting). ",
-    leadHighlight: "Dev solo, Eindhoven",
+    leadHighlight: "Eindhoven",
     lead2: ".",
     p1: "Ce que je fais au quotidien : être papa. À côté de ça, faire de la musique, écouter, respirer et regarder mon aquarium rempli de crevettes filtreuses africaines. Un jardin grand comme un timbre, exposé plein sud. J'apprécie la musique plus que le sommeil. ;)",
-    p2: "Et construire des systèmes d'agents. Des solutions pour des fonctions spécifiques, des applis de niche pour des cas d'usage étroits, et la technique qui se cache dessous.",
-    p3Highlight: "La stack suit le problème.",
-    p3: " Python est ma zone de confort, Rust pour le temps réel, TypeScript pour l'UI. C'est ce que je touche le plus en ce moment. Si une autre base a plus de sens pour un projet, j'y bascule. La contrainte, c'est rarement la syntaxe que je connais ; c'est plutôt de voir quelles options existent pour un problème, et d'oser les saisir.",
-    p4: "Outils d'IA ouverts en permanence. Claude pour le code et le chat, Perplexity pour la recherche, ChatGPT pour le travail de prompt là où ça convient.",
-    p5Before:
-      "Pas d'équipe autour de moi, et pour la plupart des choses, pas besoin d'équipe non plus. Ce qui demandait trois personnes il y a quelques années peut maintenant se faire en solo en une semaine. C'est là qu'en est l'outillage en 2026. Pour les décisions d'ingénierie qui se cachent dessous, voir ",
-    p5LinkLabel: "/patterns",
+    p2: "Et construire des automatisations IA, avec un assistant de code IA (Claude Code). Je décide de ce qui est construit, je lis et teste ce qui en ressort et je fais en sorte que ça marche pour les gens qui doivent s'en servir.",
+    p3Highlight: "Sans cet assistant, je n'écris pas de code moi-même.",
+    p3: " Je préfère le dire tout de suite. Ce que j'apporte : savoir ce qu'il faut construire, la patience de tester jusqu'à ce que ce soit juste, et expliquer ce que ça fait à des gens qui ne sont pas techniciens.",
+    p4: "Outils d'IA ouverts en permanence. Claude Code pour construire, Claude pour la réflexion, Perplexity pour la recherche.",
+    p5Before: "Ce que j'ai construit ainsi, avec le vrai statut et les chiffres d'utilisation, se trouve sur ",
+    p5LinkLabel: "la page travaux",
     p5After: ".",
   },
   origin: {
     heading: "D'où je viens",
-    marginNote: "(plus de ghost, pour être clair)",
-    p1: "De mes 18 ans à environ mes 30 ans, j'ai travaillé dans l'industrie de l'entertainment. DJ, event manager, danseur. En parallèle, plus de dix ans passés sur la production audio : en partie sous mes propres noms d'artiste, en partie comme ghostproducer pour d'autres artistes. Avec mes propres artworks et vidéos en plus. Multidisciplinaire sans que ça ait jamais été un choix délibéré, simplement parce que le travail l'exigeait.",
+    marginNote: "(pas une ligne droite, mais un fil rouge)",
+    p1: "De mes 18 ans à environ mes 30 ans, j'ai travaillé dans l'industrie du divertissement. DJ, event manager, danseur. En parallèle, plus de dix ans de production musicale : en partie sous mes propres noms d'artiste, en partie comme ghostproducer pour d'autres artistes. Avec mes propres artworks et vidéos en plus.",
     p2Before:
-      "La programmation a grandi à côté. J'ai commencé avec du HTML simple et des tutoriels de moteurs de jeu, en évoluant lentement vers du vrai logiciel. Les huit dernières années de façon intensive : d'abord pour mon propre outillage audio, puis pour des produits et du travail client. ",
-    p2Highlight: "Autodidacte, pas de joli parcours LinkedIn",
+      "Ensuite, j'ai travaillé des années dans le support IT et cloud. J'y ai appris à démêler des problèmes qui n'étaient pas les miens, et à expliquer la technique à des gens qui n'en ont aucune envie. ",
+    p2Highlight: "Pas d'études d'informatique, pas de carrière de développeur",
     p2After: ".",
-    p3: "Depuis 2018, je travaille sur AudioLaunch, mon propre produit audio. Les premières années sont passées dans la construction du concept et les premières esquisses du site. Pas de code de production, mais le modèle mental qui soutient tout ce qu'il y a en dessous. Ensuite, trois pivots de concept et plusieurs itérations reconstruites, avec un niveau de production depuis 2024. Huit ans passés dans un même espace de problème produisent quelque chose qu'aucun tutoriel n'enseigne : un sens de quelles abstractions tiennent et lesquelles tu démoliras à nouveau six mois plus tard. Désormais en ligne en open beta publique sur audio-launch.com.",
-    p4: "Ce que tout ça apporte : je comprends l'audio de fond en comble. Le DSP, et aussi ce sur quoi un producteur bute et ce qu'une UI doit faire pour ne pas gêner. J'essaie de garder ce même regard large dans le travail sur les agents. Le moteur, l'infra et l'expérience utilisateur, tout en vue en même temps.",
+    p3: "L'idée d'Audio-Launch, un studio de musique mobile, je l'ai depuis 2018. C'est seulement avec un assistant de code IA qu'elle est devenue une vraie appli, aujourd'hui en test ouvert sur Google Play. Ensuite est venu AudioLab.tools, un labo audio indépendant qui mesure ce que montre un enregistrement et s'il respecte ta spec.",
+    p4: "Ce que tout ça apporte : je sais comment l'audio doit sonner et ce qu'un producteur, un podcasteur ou une équipe voix attend d'une mesure. J'applique le même regard à l'automatisation : d'abord comprendre qui doit s'en servir, ensuite seulement construire.",
   },
   now: {
     heading: "Ce qui tourne en ce moment",
-    p1: "ECHO est mon propre orchestrateur. Local, voice-first, avec Obsidian comme mémoire. Il tourne sur mon poste principal (Ryzen 7 avec RX 6650 XT, Windows) à côté du HUD, de ComfyUI et du reste de ma stack de dev. Une machine AMD plus ancienne se trouve à côté, en banc de test Linux pour mes side-projects et mes expérimentations. Voir la page ECHO pour l'architecture et /patterns pour les décisions intéressantes.",
-    p2: "En plus de ça : AudioLaunch, mon produit audio, est désormais public. Ce qui n'est pas encore public : la méthodologie de lancement réutilisable qui en est issue. Sous NDA, j'en parle volontiers.",
+    p1: "ECHO est mon propre agent. Il lit mes mails et LinkedIn, prépare des réponses et n'envoie rien sans mon accord. Il tourne sur mon propre poste de travail et ne sert qu'à moi.",
+    p2: "À côté : AudioLab.tools avec les labs navigateur, l'API et le serveur MCP, les labs Android sur Google Play, Audio-Launch en test ouvert et quelques petits jeux. Le statut de chaque appli est sur la page travaux.",
   },
   stack: {
-    heading: "Stack",
+    heading: "Outils",
     entries: [
       {
-        heading: "Backend",
-        body: "Python (FastAPI, I/O asynchrone), Rust pour le temps réel/FFI, TypeScript pour Node et les Edge functions.",
+        heading: "Construire",
+        body: "Claude Code, tous les jours. Je décris ce qu'il faut, je lis ce qui en ressort et je le teste sur de vrais appareils et de vrais fichiers.",
       },
       {
-        heading: "Audio / mobile",
-        body: "Moteurs audio temps réel en Rust avec FFI, Android cross-platform (NDK, arm64 / armv7 / x86_64), React Native + Expo.",
+        heading: "Agents",
+        body: "MCP pour connecter des agents aux mails, à l'agenda et à d'autres systèmes. Claude pour la réflexion, des modèles locaux (Ollama) quand c'est possible.",
       },
       {
-        heading: "IA / agents",
-        body: "Anthropic Claude (API + Code) en priorité, Perplexity pour la recherche, ChatGPT pour le travail de prompt. Ollama en local (Qwen 2.5, Llama 3.2). Standard agentskills.io (compatible OpenClaw), pattern de fallback à trois niveaux, ComfyUI.",
+        heading: "Audio",
+        body: "Plus de dix ans de production musicale. Je sais ce qu'une mesure doit dire et comment vérifier un résultat avec mes oreilles et avec des fichiers de référence.",
       },
       {
-        heading: "Données",
-        body: "Supabase (Postgres + RLS, EU-Frankfurt), Cloudflare R2, flux d'événements NDJSON, patterns de vault local (Obsidian).",
+        heading: "Données et hébergement",
+        body: "Supabase dans l'UE (Francfort), Vercel, Stripe, Sentry. Je choisis ce qui est utilisé, l'assistant le met en place, je le vérifie.",
       },
       {
-        heading: "Tooling",
-        body: "Claude Code, Cursor, Stripe, EAS Build, Sentry (EU), Vercel.",
+        heading: "Support",
+        body: "Des années de support IT et cloud, Microsoft 365. Chercher pourquoi quelque chose ne marche pas, et l'expliquer.",
       },
       {
         heading: "Matériel",
-        body: "Poste principal : Ryzen 7 3700X avec RX 6650 XT (8 Go), Windows. ECHO + HUD + ComfyUI + stack de dev tournent ici. Une seconde machine AMD plus ancienne sert de banc de test Linux. Pour l'inférence lourde, je me rabats sur un accès distant à davantage de puissance GPU.",
+        body: "Poste de travail : Ryzen 7 3700X avec RX 6650 XT (8 Go), Windows. ECHO tourne ici. Une seconde machine AMD plus ancienne me sert de banc de test Linux.",
       },
     ],
   },
@@ -72,12 +71,12 @@ const fr: AboutDict = {
     heading: "Comment j'aborde les projets",
     marginNote: "(honnête = moins de surprises plus tard)",
     p1Before:
-      "Honnête sur ce qui marche et ce qui ne marche pas. Pas de promesses « livré en 2 semaines » quand c'est 4. ",
+      "Honnête sur ce qui marche et ce qui ne marche pas. Pas de « prêt en 2 semaines » quand c'est 4. ",
     p1Highlight:
-      "Je préfère mettre tôt une version moche en production qu'une belle roadmap qui ne sera jamais construite",
+      "Je préfère une version moche qui marche tôt plutôt qu'une belle roadmap qui ne sera jamais construite",
     p1After: ".",
-    p2: "L'étendue de la stack avant la spécialisation. Si je suis plongé dans du DSP audio, je dois quand même être capable de monter un flow Stripe, et inversement. Sinon le système finit par lâcher quelque part aux jointures.",
-    p3: "L'UE d'abord pour les données clients. Supabase à Frankfurt, Sentry en UE, un registre des traitements qui est réellement tenu à jour. Pas un argument marketing. Juste là où mes utilisateurs et moi vivons.",
+    p2: "Honnête sur la façon dont je construis. Je travaille avec un assistant de code IA et je le dis dès le départ. Ce que je livre, je l'ai lu et testé moi-même.",
+    p3: "L'UE d'abord pour les données clients. Supabase à Francfort, Sentry dans l'UE, un registre des traitements réellement tenu à jour. Tout simplement là où mes utilisateurs et moi vivons.",
   },
 };
 

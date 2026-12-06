@@ -48,11 +48,11 @@ export async function generateMetadata({
   // get an English-ish fallback until their dicts land (content-only; the
   // structural SEO — lang/canonical/hreflang/og:locale — is correct now).
   const title = isNl
-    ? "Nathan Renting · AI-agent & real-time audio developer"
-    : "Nathan Renting · AI agent & real-time audio developer";
+    ? "Nathan Renting · AI-automatisering (agents) · spraak/audiokwaliteit"
+    : "Nathan Renting · AI automation & AI agents · voice and audio quality";
   const description = isNl
-    ? "Nathan Renting: freelance AI engineer en AI-ontwikkelaar uit Eindhoven (NL). Bouwt AI-agent systemen (LLM-orchestratie, RAG) en real-time audio engines. Inhuren als ZZP'er, EU remote. Staat ook open voor een voltijdrol."
-    : "Nathan Renting: freelance AI engineer and real-time audio developer from Eindhoven (NL). Builds AI-agent systems (LLM orchestration, RAG) and real-time audio engines. Available to hire on contract (ZZP), EU remote. Also open to a full-time role.";
+    ? "Nathan Renting uit Eindhoven: AI-automatisering met agents en spraak- en audiokwaliteit meten. Oprichter van AudioLab.tools. Bouwt met Claude Code. Freelance (ZZP), 2-3 dagen per week, ook open voor een voltijdrol."
+    : "Nathan Renting from Eindhoven (NL): AI automation with agents, and voice and audio quality testing. Founder of AudioLab.tools. Builds with Claude Code. Freelance and contract work, 2-3 days a week, also open to a full-time role.";
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -63,8 +63,7 @@ export async function generateMetadata({
     description,
     alternates: buildAlternates("", locale),
     openGraph: {
-      title:
-        "Nathan Renting · Solo AI engineer + real-time audio. Eindhoven, NL.",
+      title,
       description,
       url: `${SITE_URL}/${locale}`,
       siteName: "nathanrenting.dev",
@@ -73,14 +72,13 @@ export async function generateMetadata({
       images: [
         {
           url: "/nathan-portret.png",
-          alt: "Nathan Renting, solo AI-agent & real-time audio developer, Eindhoven",
+          alt: "Nathan Renting, Eindhoven",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title:
-        "Nathan Renting · Solo AI engineer + real-time audio. Eindhoven, NL.",
+      title,
       description,
       images: ["/nathan-portret.png"],
     },

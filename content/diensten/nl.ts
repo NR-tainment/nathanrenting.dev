@@ -4,7 +4,7 @@ const nl: DienstenDict = {
   meta: {
     title: "Diensten",
     description:
-      "Freelance AI- en software-engineering vanuit Eindhoven. Agent-systemen bouwen, LLM-integratie, Claude API, RAG en EU-compliante infra. ZZP-inhuur, 2-3 dagen per week.",
+      "Freelance AI-automatisering met agents en spraak- en audiokwaliteit meten, vanuit Eindhoven. Gebouwd met Claude Code. ZZP-inhuur, 2-3 dagen per week.",
   },
   h1: "Diensten",
   introBefore:
@@ -16,61 +16,43 @@ const nl: DienstenDict = {
   items: [
     {
       href: "/diensten/ai-agents-bouwen-nederland",
-      title: "AI agents bouwen",
+      title: "AI-automatisering met agents",
       oneLiner:
-        "Productie-agents van prompt tot werkend onderdeel van je product. LLM-orchestratie, tool-calling, RAG. ECHO als live referentie.",
-      deliverable: "2–4 weken · prototype tot productie",
-      tags: ["AI Agents", "LLM", "Python"],
+        "Een proces dat nu handwerk is laten draaien met een agent: mail, leads, rapportages. Gebouwd met Claude Code, door mij getest. Een mens geeft akkoord voordat er iets de deur uit gaat.",
+      deliverable: "1-4 weken · per proces",
+      tags: ["AI-agents", "Automatisering", "MCP"],
     },
     {
-      href: "/hire?topic=claude-api",
-      title: "Claude API integratie",
+      href: "/hire?topic=mcp",
+      title: "Koppelingen via MCP",
       oneLiner:
-        "Claude in jouw stack krijgen zonder dat het een speeltje blijft. Streaming, tool use, kosten onder controle. Twee weken, niet twee kwartalen.",
-      deliverable: "2 weken · vaste prijs",
-      tags: ["Claude API", "Anthropic", "TypeScript"],
+        "Een agent laten werken met je mail, agenda, CRM of eigen systemen. AudioLab heeft zelf een MCP-server, dus ik ken ook de andere kant.",
+      deliverable: "1-2 weken",
+      tags: ["MCP", "Integratie"],
       wip: true,
     },
     {
-      href: "/hire?topic=rag",
-      title: "RAG op je eigen kennis",
+      href: "/hire?topic=audio",
+      title: "Spraak- en audiokwaliteit meten",
       oneLiner:
-        "Je documenten, tickets of FAQ doorzoekbaar voor een LLM. EU-hosted vector store als je AVG serieus neemt. Geen hype, wel antwoorden.",
-      deliverable: "1–3 weken · jouw data, jouw infra",
-      tags: ["RAG", "Embeddings", "EU-infra"],
-      wip: true,
-    },
-    {
-      href: "/hire?topic=workflows",
-      title: "LLM-workflows automatiseren",
-      oneLiner:
-        "Intake, rapportage, classificatie: het werk dat niemand leuk vindt. Eén agent ervoor, jij doet de rest van je dag.",
-      deliverable: "1–2 weken per flow",
-      tags: ["Automation", "Workflows", "Agents"],
-      wip: true,
-    },
-    {
-      href: "/hire?topic=eu-infra",
-      title: "EU-compliante AI-infra",
-      oneLiner:
-        "Hosting in Frankfurt of Amsterdam, geen data naar de VS. Voor wie AVG niet als checkbox ziet maar als ontwerpkeuze.",
-      deliverable: "1 week setup · maandelijkse review",
-      tags: ["EU", "AVG", "Hosting"],
+        "Voor voice-agents, callcenters en podcasts: eerst meten wat de audio laat zien, voordat je het model de schuld geeft. Met AudioLab.tools.",
+      deliverable: "Vaste prijs per audit",
+      tags: ["Voice AI", "Audio", "QA"],
       wip: true,
     },
     {
       href: "/hire?topic=devflow",
-      title: "Claude Code in je dev-flow",
+      title: "Claude Code in je team",
       oneLiner:
-        "MCP servers, custom skills, agents die je team echt gebruikt. Geen demo-magie, wel minder repetitief werk per sprint.",
+        "Laten zien hoe je met een codeerassistent bouwt: wat je eraan overlaat, hoe je controleert wat terugkomt en waar het misgaat.",
       deliverable: "1 week pilot · jouw repo",
-      tags: ["Claude Code", "MCP", "DX"],
+      tags: ["Claude Code", "MCP"],
       wip: true,
     },
   ],
   wipBadgeLabel: "vraag aan →",
   outro:
-    "Eén dienst heeft een uitgewerkte pagina, de rest krijgt die per week. Past iets nu al? Mail of bel via /hire. Sneller is altijd een gesprek.",
+    "Eén dienst heeft een uitgewerkte pagina. Past iets? Mail of bel via /hire. Sneller is altijd een gesprek.",
 };
 
 export default nl;

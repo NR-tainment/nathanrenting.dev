@@ -8,7 +8,7 @@ export type AboutDict = {
   // fragment is split out so the markup stays in the page)
   intro: {
     lead1: string; // "Nathan Renting (officieel: Jonathan David Renting). "
-    leadHighlight: string; // "Solo dev, Eindhoven"
+    leadHighlight: string; // "Eindhoven"
     lead2: string; // "."
     p1: string; // daily life
     p2: string; // and building agent systems

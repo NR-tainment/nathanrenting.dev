@@ -2,101 +2,95 @@ import type { AiAgentsDict } from "./types";
 
 const nl: AiAgentsDict = {
   meta: {
-    title: "AI agents bouwen · freelance, Nederland en EU remote",
+    title: "AI-automatisering met agents · freelance, Eindhoven en EU remote",
     description:
-      "AI agent ontwikkelaar voor het MKB. LLM-orchestratie, tool-calling, RAG en Claude API. Productie-agents van prompt tot werkend onderdeel van je product. ZZP-inhuur, Eindhoven en EU remote.",
+      "Een proces automatiseren met AI-agents: mail, leads, rapportages, koppelingen via MCP. Gebouwd met Claude Code, getest en uitgelegd door Nathan Renting. ZZP-inhuur, Eindhoven en EU remote.",
   },
-  eyebrow: "Dienst · freelance AI engineer",
-  h1Lead: "AI agents bouwen. ",
-  h1Accent: "Productie, niet demo",
+  eyebrow: "Dienst · AI-automatisering",
+  h1Lead: "AI-automatisering met agents. ",
+  h1Accent: "Met een mens die akkoord geeft",
   h1Tail: ".",
   intro:
-    "Ik bouw AI agent systemen die echt draaien, end-to-end. LLM-orchestratie, tool-calling, RAG, en de integratie in je bestaande stack. Solo, vanuit Eindhoven, beschikbaar 2-3 dagen per week voor klanten in Nederland en de EU.",
+    "Ik automatiseer processen met AI-agents, samen met een AI-codeerassistent (Claude Code). Ik bepaal wat er gebouwd wordt, lees en test wat terugkomt en zorg dat het werkt voor de mensen die ermee moeten werken. Zonder die assistent schrijf ik zelf geen code. Beschikbaar 2-3 dagen per week, vanuit Eindhoven.",
   ctaPrimary: "Plan een call →",
-  ctaSecondary: "Zie ECHO als referentie",
+  ctaSecondary: "Zie ECHO, mijn eigen agent",
   help: {
     heading: "Waar ik mee help",
-    lead: "De projecten waar ik het meeste waarde toevoeg:",
+    lead: "Het soort werk waar een agent echt tijd scheelt:",
     bullets: [
       {
-        strong: "Agent vanaf nul opzetten.",
-        body: "LLM-orchestratie · tool-calling · geheugen-laag · de hele architectuur. Niet een chatbot die alleen praat, wel een agent die taken uitvoert en doorgaat waar je gisteren stopte.",
+        strong: "Mail en berichten.",
+        body: "Binnenkomende mail doorlezen, sorteren en een antwoord klaarzetten. Jij leest het en drukt zelf op verzenden.",
       },
       {
-        strong: "Bestaande LLM-integratie verbeteren.",
-        body: "Routing tussen modellen, kosten omlaag, latency omlaag, betrouwbaarheid omhoog. Vaak met multi-tier fallback en lokale modellen voor de goedkope vragen.",
+        strong: "Leads en opvolging.",
+        body: "Bijhouden wie wat vroeg, wie nog antwoord moet krijgen en wat de volgende stap is.",
       },
       {
-        strong: "RAG opzetten op je eigen documenten.",
-        body: 'Embeddings, chunking, retrieval-strategie, evaluatie. Geen generieke "load and chat", wel geconfigureerd op jouw corpus en jouw vragen.',
+        strong: "Rapportages.",
+        body: "Cijfers uit een paar systemen bij elkaar zetten in een vast overzicht, met de bron erbij.",
       },
       {
-        strong: "Claude API integratie.",
-        body: "Tool-use, MCP-servers, streaming, prompt caching. Voor teams die van een prototype naar productie willen zonder de standaard valkuilen tegen te komen.",
+        strong: "Koppelingen via MCP.",
+        body: "Een agent laten werken met je mail, agenda, CRM of eigen systemen, met alleen de rechten die nodig zijn.",
       },
       {
-        strong: "Workflow-automatisering met agents.",
-        body: "SDR-agents, support-flows, factuurverwerking, content-pipelines. Met de juiste guardrails en monitoring zodat het niet stilletjes kapot gaat.",
+        strong: "Claude Code in je team.",
+        body: "Laten zien hoe je met een codeerassistent bouwt, wat je eraan overlaat en hoe je controleert wat terugkomt.",
       },
     ],
   },
   stack: {
-    heading: "De stack die ik pak",
-    leadHighlight: "Stack volgt het probleem",
-    leadAfter:
-      ", maar dit is wat ik in praktijk het meeste raak voor agent-werk:",
+    heading: "Waarmee ik werk",
+    leadHighlight: "Het gereedschap volgt het probleem",
+    leadAfter: ". Dit gebruik ik het meest:",
     rows: [
       {
-        label: "LLM",
-        body: "Anthropic Claude (Sonnet · Haiku · Opus). Lokaal Ollama (Qwen 2.5, Llama 3.2) voor goedkope routes en offline-fallback.",
+        label: "Bouwen",
+        body: "Claude Code. Ik beschrijf wat er moet komen, lees wat terugkomt en test het.",
       },
       {
-        label: "Backend",
-        body: "Python en FastAPI. Async I/O · tool-registry · streaming. Rust waar latency telt.",
+        label: "Modellen",
+        body: "Anthropic Claude. Lokale modellen (Ollama) voor eenvoudige taken die op je eigen machine kunnen blijven.",
       },
       {
-        label: "Tooling",
-        body: "Tool-calling · MCP · agentskills.io-patroon (OpenClaw-compatibel). Multi-tier fallback voor productie-betrouwbaarheid.",
+        label: "Koppelen",
+        body: "MCP, zodat een agent met bestaande systemen kan werken in plaats van ernaast.",
       },
       {
-        label: "Memory",
-        body: "Obsidian-vault als context-repository (Letta-stijl), ADD-only extraction, optionele Qdrant voor vector-recall.",
-      },
-      {
-        label: "Infra",
-        body: "Supabase EU · Cloudflare R2 · Sentry EU · Stripe. Vercel of een eigen VPS met Coolify als het past.",
+        label: "Hosting",
+        body: "In de EU waar het kan: Supabase in Frankfurt, Sentry EU.",
       },
       {
         label: "Niet",
-        body: "Geen vendor lock-in zonder reden. Geen LangChain-spaghetti. Geen agent-framework als 100 regels Python het ook doet.",
+        body: "Geen agent die zelfstandig mailt, betaalt of verstuurt zonder dat een mens akkoord geeft.",
       },
     ],
   },
   proof: {
-    heading: "Bewijs: ECHO",
-    marginNote: "(geen pitch-deck, live in een call)",
-    p1: "Ik bouw niet alleen voor klanten. Ik bouw voor mezelf. ECHO is mijn eigen agent-orchestrator die dagelijks draait op mijn bureau. Voice-first, routed tussen lokaal Ollama en Claude, eigen geheugen in een Obsidian-vault, live HUD met system stats. Tien jaar audio-DNA eronder voor de voice-laag.",
-    p2Before: "Wat ECHO bewijst voor klantwerk: ",
-    p2Highlight:
-      "ik weet waar agents breken in productie, en hoe je dat voorkomt",
+    heading: "Voorbeeld: ECHO",
+    marginNote: "(live te zien in een call)",
+    p1: "Ik gebruik zelf elke dag een agent. ECHO leest mijn mail en LinkedIn door en zet antwoorden klaar. Hij verstuurt niets zonder mijn akkoord. Gebouwd met Claude Code, alleen voor mezelf.",
+    p2Before: "Wat ECHO me geleerd heeft voor klantwerk: ",
+    p2Highlight: "een agent is pas nuttig als je hem durft te vertrouwen",
     p2After:
-      ". De architectuur-keuzes die je vroeg maakt (memory-laag, routing, tool-registry, fallback-strategie) bepalen of je over zes maanden nog steeds blij bent met de codebase, of dat je opnieuw begint.",
-    link: "→ Lees over ECHO",
+      ". Daarom bouw ik altijd een moment in waarop een mens meekijkt, en test ik met echte voorbeelden voordat iets in gebruik gaat.",
+    link: "→ Bekijk de status van ECHO en mijn andere apps",
   },
   forWho: {
     heading: "Voor wie dit het beste werkt",
     bullets: [
       {
-        strong: "SaaS-bedrijven",
-        body: " die een AI-feature naar productie willen krijgen zonder een vast team aan te nemen. Eén of twee sprints van mij is vaak genoeg om het werkend te krijgen.",
+        strong: "MKB met handwerk dat blijft liggen",
+        body: ": mail, opvolging, rapportages. Werk waar geen team voor is.",
       },
       {
-        strong: "MKB met interne automatisering.",
-        body: " Agents voor support, sales-development, factuurverwerking, content-flows. Werk dat anders blijft liggen omdat er geen team voor is.",
+        strong: "Teams die met Claude Code willen beginnen",
+        body: " en willen zien hoe dat in de praktijk gaat, inclusief waar het misgaat.",
       },
       {
-        strong: "Solo founders en kleine teams",
-        body: " die de AI-laag onder hun product willen, maar liever niet zelf de hele LLM-economie hoeven uit te zoeken.",
+        strong: "Voice- en spraakteams",
+        body: " die willen weten of hun probleem in de audio zit of in het model. Daar meet AudioLab.tools.",
       },
     ],
   },
@@ -114,13 +108,13 @@ const nl: AiAgentsDict = {
       },
       {
         strong: "Eén betaalde week eerst.",
-        body: "Voor langere engagements: één week werken om het ritme te checken voordat we doortrekken.",
+        body: "Voor langere klussen: één week werken om het ritme te checken voordat we doortrekken.",
       },
     ],
   },
   cta: {
     heading: "Klaar om te starten?",
-    body: "Tarief, beschikbaarheid en het formulier staan op de hire-pagina. Beschikbaar voor klanten in Nederland en EU remote, 2-3 dagen per week, vanuit Eindhoven. Daarnaast sta ik open voor een voltijdrol bij het juiste team.",
+    body: "Tarief, beschikbaarheid en het formulier staan op de inhuurpagina. Beschikbaar 2-3 dagen per week, remote vanuit Eindhoven of op locatie in de regio. Daarnaast sta ik open voor een voltijdrol bij het juiste team.",
     link: "→ Naar /hire (tarief + contact)",
   },
 };

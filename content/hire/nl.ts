@@ -4,29 +4,29 @@ const nl: HireDict = {
   meta: {
     title: "Huur me in",
     description:
-      "ZZP-inhuur via eenmanszaak, 2-3 dagen per week, €110-130/u. Agent-systemen, AI-automatisering, audio/mobile, EU-compliante infra. Ook open voor een voltijdrol.",
+      "ZZP-inhuur via eenmanszaak, 2-3 dagen per week, €110-130/u. AI-automatisering met agents en spraak- en audiokwaliteit meten. Ook open voor een voltijdrol.",
   },
   h1: "Huur me in",
   availability: "Beschikbaar · 2-3 dagen per week · open voor voltijd",
   what: {
     heading: "Wat ik voor klanten doe",
-    lead: "Technische klussen waar het team klein is, of waar het team eigenlijk gewoon jij bent. De vorm waarin ik het beste werk:",
+    lead: "Klussen waar het team klein is, of waar het team eigenlijk gewoon jij bent. Ik bouw met een AI-codeerassistent (Claude Code): ik bepaal wat er gebouwd wordt, lees en test wat terugkomt en zorg dat het werkt. Zonder die assistent schrijf ik zelf geen code. Waar ik je mee help:",
     bullets: [
       {
-        strong: "Agent-systemen opzetten of uitbreiden.",
-        body: "Tool-dispatch, agentskills.io-patroon, vault-backed memory, Claude-tooling die ook echt onderhoudbaar blijft.",
+        strong: "Een proces automatiseren met AI-agents.",
+        body: "Mail, leads, rapportages, koppelingen via MCP. Zo opgezet dat een mens akkoord geeft voordat er iets de deur uit gaat.",
       },
       {
-        strong: "AI-automatisering.",
-        body: "Interne tooling, integraties, ERP-extensies, agent-augmented ops. Python-first.",
+        strong: "Claude Code in je team.",
+        body: "Laten zien hoe je met een codeerassistent bouwt, wat je wel en niet aan hem overlaat en hoe je controleert wat terugkomt.",
       },
       {
-        strong: "Realtime audio en mobile.",
-        body: "Rust audio-engines met FFI, cross-platform Android (NDK), React Native met betaal-flows. Tien jaar plus achtergrond als audio-producer, dus ik snap ook wat een muzikant of producer aan de UI-kant verwacht.",
+        strong: "Spraak- en audiokwaliteit meten.",
+        body: "Voor voice-agents, callcenters en podcasts: loudness, clipping, ruis, uitval en wat een telefooncodec met spraak doet. Met AudioLab.tools, en met ruim tien jaar muziekproductie als oor.",
       },
       {
-        strong: "EU-compliante infrastructuur.",
-        body: "Supabase EU, Sentry EU, Verwerkingsregister-discipline, DPA-praktijk.",
+        strong: "Techniek uitleggen.",
+        body: "Aan mensen die geen techneut zijn. Dat leerde ik in jaren IT- en cloudsupport.",
       },
     ],
   },
@@ -49,15 +49,15 @@ const nl: HireDict = {
       },
       {
         label: "Locatie",
-        body: "Remote-preferred vanuit Eindhoven. Heel NL bereikbaar voor kickoff of een kritische review.",
+        body: "Remote vanuit Eindhoven, of op locatie in de regio.",
       },
       {
-        label: "Stack",
-        body: "Python, Rust, TypeScript, React Native, agentskills.io-stack (OpenClaw-compatibel · multi-model: Claude / Perplexity / ChatGPT / lokaal), Supabase, Stripe.",
+        label: "Hoe ik bouw",
+        body: "Met Claude Code. Ik bepaal wat er gebouwd wordt, lees en test wat terugkomt. Zonder die assistent schrijf ik zelf geen code.",
       },
       {
         label: "Wat ik niet doe",
-        body: "Pure consulting zonder bouwen. Generieke CMS-bouw.",
+        body: "Klussen waarvoor je iemand zoekt die zelf, zonder assistent, code schrijft. Generieke CMS-bouw.",
       },
     ],
   },

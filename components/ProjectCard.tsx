@@ -23,7 +23,7 @@ export function ProjectCard({
       <Link
         href={href}
         className="absolute inset-0 rounded-md"
-        aria-label={`Open case study voor ${title}`}
+        aria-label={title}
       >
         <span className="sr-only">{title}</span>
       </Link>
@@ -63,9 +63,6 @@ export function ProjectCard({
               {tag}
             </span>
           ))}
-        </div>
-        <div className="mt-4 text-xs font-mono text-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity">
-          read the case →
         </div>
       </div>
     </div>

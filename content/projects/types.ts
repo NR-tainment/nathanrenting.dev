@@ -1,39 +1,29 @@
-export type ProjectCardContent = {
-  href: string; // path without locale prefix
-  title: string;
-  oneLiner: string;
-  tags: string[];
-  status: string;
-  externalUrl?: string;
-};
+import type { AppKey, NumberKey, Status } from "@/content/status-data";
 
+/**
+ * Werk & status. De apps, statussen en getallen staan in content/status-data.ts;
+ * hier staan alleen de woorden per taal.
+ */
 export type ProjectsDict = {
   meta: { title: string; description: string };
   h1: string;
-  introBefore: string; // text before the /patterns link
-  introLinkLabel: string; // "/patterns"
-  introAfter: string; // "."
-  cards: {
-    echo: ProjectCardContent;
-    therapyvault: ProjectCardContent;
-    audiolab: ProjectCardContent;
-    audiolaunch: ProjectCardContent;
-    captioncompass: ProjectCardContent;
-    photoflow: ProjectCardContent;
-    familykart: ProjectCardContent;
-  };
-  stealth: {
-    label: string;
-    marginNote: string;
-    method: {
-      category: string;
-      status: string;
-      part1: string;
-      redacted1: string;
-      part2: string;
-      redacted2: string;
-      part3: string;
-    };
-    note: string;
+  intro: string;
+  howBuilt: string;
+  asOfLabel: string; // "Stand"
+  statusLabels: Record<Status, string>;
+  groups: Record<
+    "audiolab" | "labs" | "audiolaunch" | "echo" | "games",
+    { heading: string; body: string }
+  >;
+  apps: Record<AppKey, string>; // korte toelichting per app
+  numbers: {
+    heading: string;
+    intro: string;
+    partialNote: string; // uitleg bij * (maand nog niet compleet)
+    sourceLabel: string; // "Bron"
+    countedLabel: string; // "Geteld op"
+    methodLabel: string; // "Hoe geteld"
+    rows: Record<NumberKey, { label: string; method: string }>;
+    omitted: string; // wat er bewust niet staat
   };
 };

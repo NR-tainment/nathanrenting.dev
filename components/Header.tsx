@@ -15,7 +15,6 @@ export function Header({
   const navItems = [
     { href: `/${locale}/projects`, label: nav.work, mobile: true },
     { href: `/${locale}/diensten`, label: nav.services, mobile: true },
-    { href: `/${locale}/patterns`, label: nav.patterns, mobile: false },
     { href: `/${locale}/about`, label: nav.about, mobile: false },
     { href: `/${locale}/hire`, label: nav.hire, mobile: true },
   ];

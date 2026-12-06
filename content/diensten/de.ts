@@ -4,7 +4,7 @@ const de: DienstenDict = {
   meta: {
     title: "Leistungen",
     description:
-      "Freiberufliche KI- und Software-Entwicklung aus Eindhoven. Agentensysteme bauen, LLM-Integration, Claude API, RAG und EU-konforme Infrastruktur. Freelancer-Buchung, 2-3 Tage pro Woche.",
+      "Freiberufliche KI-Automatisierung mit Agenten und Messung von Sprach- und Audioqualität, aus Eindhoven. Gebaut mit Claude Code. Freelance-Einsatz, 2-3 Tage pro Woche.",
   },
   h1: "Leistungen",
   introBefore:
@@ -16,61 +16,43 @@ const de: DienstenDict = {
   items: [
     {
       href: "/diensten/ai-agents-bouwen-nederland",
-      title: "AI Agents bauen",
+      title: "KI-Automatisierung mit Agenten",
       oneLiner:
-        "Produktions-Agents vom Prompt bis zum funktionierenden Teil deines Produkts. LLM-Orchestrierung, Tool-Calling, RAG. ECHO als Live-Referenz.",
-      deliverable: "2–4 Wochen · Prototyp bis Produktion",
-      tags: ["AI Agents", "LLM", "Python"],
+        "Einen Prozess, der heute Handarbeit ist, mit einem Agenten laufen lassen: Mails, Leads, Berichte. Gebaut mit Claude Code, von mir getestet. Ein Mensch stimmt zu, bevor etwas rausgeht.",
+      deliverable: "1-4 Wochen · pro Prozess",
+      tags: ["KI-Agenten", "Automatisierung", "MCP"],
     },
     {
-      href: "/hire?topic=claude-api",
-      title: "Claude API Integration",
+      href: "/hire?topic=mcp",
+      title: "Anbindungen über MCP",
       oneLiner:
-        "Claude in deinen Stack bringen, ohne dass es Spielerei bleibt. Streaming, Tool Use, Kosten im Griff. Zwei Wochen, nicht zwei Quartale.",
-      deliverable: "2 Wochen · Festpreis",
-      tags: ["Claude API", "Anthropic", "TypeScript"],
+        "Einen Agenten mit deinen Mails, deinem Kalender, deinem CRM oder deinen eigenen Systemen arbeiten lassen. AudioLab hat selbst einen MCP-Server, ich kenne also auch die andere Seite.",
+      deliverable: "1-2 Wochen",
+      tags: ["MCP", "Integration"],
       wip: true,
     },
     {
-      href: "/hire?topic=rag",
-      title: "RAG auf deinem eigenen Wissen",
+      href: "/hire?topic=audio",
+      title: "Sprach- und Audioqualität messen",
       oneLiner:
-        "Deine Dokumente, Tickets oder FAQ für ein LLM durchsuchbar. EU-gehosteter Vector Store, wenn du DSGVO ernst nimmst. Kein Hype, sondern Antworten.",
-      deliverable: "1–3 Wochen · deine Daten, deine Infra",
-      tags: ["RAG", "Embeddings", "EU-Infra"],
-      wip: true,
-    },
-    {
-      href: "/hire?topic=workflows",
-      title: "LLM-Workflows automatisieren",
-      oneLiner:
-        "Aufnahme, Reporting, Klassifizierung: die Arbeit, die niemand mag. Ein Agent übernimmt, du machst den Rest deines Tages.",
-      deliverable: "1–2 Wochen pro Flow",
-      tags: ["Automation", "Workflows", "Agents"],
-      wip: true,
-    },
-    {
-      href: "/hire?topic=eu-infra",
-      title: "DSGVO-konforme KI-Infrastruktur",
-      oneLiner:
-        "Hosting in Frankfurt oder Amsterdam, keine Daten in die USA. Für Teams, die DSGVO als Design-Entscheidung sehen, nicht als Häkchen.",
-      deliverable: "1 Woche Setup · monatliches Review",
-      tags: ["EU", "DSGVO", "Hosting"],
+        "Für Voice-Agenten, Callcenter und Podcasts: erst messen, was das Audio zeigt, bevor du dem Modell die Schuld gibst. Mit AudioLab.tools.",
+      deliverable: "Festpreis pro Audit",
+      tags: ["Voice AI", "Audio", "QA"],
       wip: true,
     },
     {
       href: "/hire?topic=devflow",
-      title: "Claude Code in deinem Dev-Flow",
+      title: "Claude Code in deinem Team",
       oneLiner:
-        "MCP-Server, Custom Skills, Agents, die dein Team wirklich nutzt. Keine Demo-Magie, dafür weniger repetitive Arbeit pro Sprint.",
+        "Zeigen, wie man mit einem Coding-Assistenten baut: was man ihm überlässt, wie man prüft, was zurückkommt, und wo es schiefgeht.",
       deliverable: "1 Woche Pilot · dein Repo",
-      tags: ["Claude Code", "MCP", "DX"],
+      tags: ["Claude Code", "MCP"],
       wip: true,
     },
   ],
   wipBadgeLabel: "Anfragen →",
   outro:
-    "Eine Leistung hat eine ausgearbeitete Seite, die anderen folgen wöchentlich. Passt jetzt schon etwas? Mail oder Anruf über /hire. Ein Gespräch ist immer schneller.",
+    "Eine Leistung hat eine ausgearbeitete Seite. Passt etwas? Mail oder Anruf über /hire. Ein Gespräch ist immer schneller.",
 };
 
 export default de;

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ProjectCard } from "@/components/ProjectCard";
-import { StealthCard } from "@/components/StealthCard";
 import {
   SketchUnderline,
   SketchBox,
@@ -10,34 +9,11 @@ import {
   MarginNote,
   DrawnArrow,
   SectionReveal,
-  Redacted,
   ChalkDoodle,
 } from "@/components/sketch";
 import { type Locale, HREFLANG } from "@/content/config";
 import { hasLocale, getDictionary } from "@/content/dictionaries";
 import { buildAlternates, jsonLd, localizedUrl, SITE_URL } from "@/lib/seo";
-
-function PatternLink({
-  href,
-  children,
-}: {
-  href: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <Link
-      href={href}
-      className="group flex items-center justify-between gap-2 border border-zinc-800 rounded px-4 py-3 text-sm text-zinc-200 hover:border-cyan-700 hover:bg-zinc-900/40 transition-all"
-    >
-      <span className="group-hover:text-cyan-400 transition-colors">
-        {children}
-      </span>
-      <span className="text-zinc-600 group-hover:text-cyan-400 transition-colors">
-        →
-      </span>
-    </Link>
-  );
-}
 
 export async function generateMetadata({
   params,
@@ -78,16 +54,15 @@ export default async function Home({
       {
         "@type": "Service",
         "@id": `${SITE_URL}/#service`,
-        name: "Freelance AI-agent & real-time audio development",
+        name: "Freelance AI automation with agents · voice and audio quality testing",
         serviceType: [
-          "AI agent development",
-          "LLM orchestration",
-          "Real-time audio engineering",
+          "AI automation with AI agents",
+          "Voice and audio quality testing",
         ],
         provider: { "@id": `${SITE_URL}/#nathan` },
         areaServed: "EU (remote)",
         description:
-          "Solo freelance ontwikkeling van AI-agent systemen (LLM-orchestratie, tool-calling, RAG) en real-time audio engines. ZZP-inhuur, 2–3 dagen per week, EU remote. Ook open voor een voltijdrol.",
+          "AI-automatiseringen met agents, gebouwd met een AI-codeerassistent (Claude Code), en het meten van spraak- en audiokwaliteit. ZZP-inhuur, 2-3 dagen per week, EU remote. Ook open voor een voltijdrol.",
         offers: {
           "@type": "Offer",
           availability: "https://schema.org/InStock",
@@ -127,35 +102,6 @@ export default async function Home({
     })),
   };
 
-  // ItemList of the most recent writeups → each a TechArticle ref with real
-  // headline + datePublished + author #nathan. Gives answer-engines a citable,
-  // dated list of first-party writing surfaced from the home page.
-  const writingSchema = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "@id": `${localizedUrl(locale, "")}#writing`,
-    name: t.writing.heading,
-    inLanguage: HREFLANG[locale],
-    itemListOrder: "https://schema.org/ItemListOrderDescending",
-    itemListElement: t.writing.items.map((item, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      item: {
-        "@type": "TechArticle",
-        "@id": `${localizedUrl(locale, item.href)}#article`,
-        headline: item.headline,
-        abstract: item.summary,
-        url: localizedUrl(locale, item.href),
-        datePublished: item.datePublished,
-        dateModified: item.datePublished,
-        inLanguage: HREFLANG[locale],
-        author: { "@id": `${SITE_URL}/#nathan` },
-        publisher: { "@id": `${SITE_URL}/#org` },
-        isPartOf: { "@id": `${localizedUrl(locale, "")}#webpage` },
-      },
-    })),
-  };
-
   const cards = t.projects;
 
   return (
@@ -167,10 +113,6 @@ export default async function Home({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLd(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: jsonLd(writingSchema) }}
       />
       {/* Hero */}
       <section className="mb-20 relative">
@@ -216,7 +158,7 @@ export default async function Home({
 
       <DrawnArrow className="mb-16" />
 
-      {/* What I do — projects */}
+      {/* What runs: links to the status page */}
       <SectionReveal className="mb-20 relative">
         <h2 className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-6 flex items-center gap-3">
           <ChalkDoodle type="asterisk" className="opacity-60" />
@@ -227,173 +169,36 @@ export default async function Home({
           {t.work.marginNote}
         </MarginNote>
 
-        <SketchBox className="rounded-md" seed={11}>
+        <SketchBox className="rounded-md" seed={29}>
           <ProjectCard
-            href={p(cards.echo.href)}
-            title={cards.echo.title}
-            oneLiner={cards.echo.oneLiner}
-            tags={cards.echo.tags}
-            status={cards.echo.status}
+            href={p(cards.audiolab.href)}
+            title={cards.audiolab.title}
+            oneLiner={cards.audiolab.oneLiner}
+            tags={cards.audiolab.tags}
+            status={cards.audiolab.status}
+            externalUrl={cards.audiolab.externalUrl}
           />
         </SketchBox>
 
-        {/* Revenue-facing audio products — SketchBox-featured pair so they
-            read as primary alongside ECHO. */}
         <div className="mt-4 grid md:grid-cols-2 gap-3">
-          <SketchBox className="rounded-md" seed={19}>
+          {[cards.labs, cards.audiolaunch, cards.echo, cards.games].map((c) => (
             <ProjectCard
-              href={p(cards.audiolaunch.href)}
-              title={cards.audiolaunch.title}
-              oneLiner={cards.audiolaunch.oneLiner}
-              tags={cards.audiolaunch.tags}
-              status={cards.audiolaunch.status}
-              externalUrl={cards.audiolaunch.externalUrl}
+              key={c.title}
+              href={p(c.href)}
+              title={c.title}
+              oneLiner={c.oneLiner}
+              tags={c.tags}
+              status={c.status}
+              externalUrl={c.externalUrl}
             />
-          </SketchBox>
-          <SketchBox className="rounded-md" seed={29}>
-            <ProjectCard
-              href={p(cards.audiolab.href)}
-              title={cards.audiolab.title}
-              oneLiner={cards.audiolab.oneLiner}
-              tags={cards.audiolab.tags}
-              status={cards.audiolab.status}
-              externalUrl={cards.audiolab.externalUrl}
-            />
-          </SketchBox>
-        </div>
-
-        <div className="mt-4 grid md:grid-cols-2 gap-3">
-          <ProjectCard
-            href={p(cards.therapyvault.href)}
-            title={cards.therapyvault.title}
-            oneLiner={cards.therapyvault.oneLiner}
-            tags={cards.therapyvault.tags}
-            status={cards.therapyvault.status}
-          />
-          <ProjectCard
-            href={p(cards.captioncompass.href)}
-            title={cards.captioncompass.title}
-            oneLiner={cards.captioncompass.oneLiner}
-            tags={cards.captioncompass.tags}
-            status={cards.captioncompass.status}
-          />
-          <ProjectCard
-            href={p(cards.photoflow.href)}
-            title={cards.photoflow.title}
-            oneLiner={cards.photoflow.oneLiner}
-            tags={cards.photoflow.tags}
-            status={cards.photoflow.status}
-          />
-          <ProjectCard
-            href={p(cards.familykart.href)}
-            title={cards.familykart.title}
-            oneLiner={cards.familykart.oneLiner}
-            tags={cards.familykart.tags}
-            status={cards.familykart.status}
-          />
-        </div>
-
-        <div className="mt-8 mb-4 font-mono text-xs uppercase tracking-widest text-zinc-500 flex items-center gap-3">
-          <ChalkDoodle type="x-mark" className="opacity-60" />
-          {t.stealth.label}
-        </div>
-
-        <StealthCard
-          category={t.stealth.method.category}
-          description={
-            <>
-              {t.stealth.method.part1}
-              <Redacted variant="wipe">{t.stealth.method.redacted1}</Redacted>
-              {t.stealth.method.part2}
-              <Redacted>{t.stealth.method.redacted2}</Redacted>
-              {t.stealth.method.part3}
-            </>
-          }
-          status={t.stealth.method.status}
-        />
-
-        <p className="mt-6 text-xs font-mono text-zinc-500">{t.work.ndaNote}</p>
-      </SectionReveal>
-
-      {/* Divider between sections */}
-      <div className="flex justify-center my-12 opacity-40">
-        <ChalkDoodle type="divider" color="#52525b" />
-      </div>
-
-      {/* Patterns */}
-      <SectionReveal className="mb-20 relative">
-        <h2 className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-6 flex items-center gap-3">
-          <ChalkDoodle type="asterisk" className="opacity-60" />
-          <SketchUnderline seed={7}>{t.patterns.heading}</SketchUnderline>
-        </h2>
-
-        <MarginNote position="left" rotate={2}>
-          {t.patterns.marginNote}
-        </MarginNote>
-
-        <p className="text-zinc-400 leading-relaxed mb-6">{t.patterns.intro}</p>
-        <div className="grid md:grid-cols-2 gap-3">
-          {t.patterns.links.map((link) => (
-            <PatternLink key={link.href} href={p(link.href)}>
-              {link.label}
-            </PatternLink>
           ))}
         </div>
+
         <Link
-          href={p("/patterns")}
+          href={p("/projects")}
           className="inline-block mt-6 font-mono text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
         >
-          {t.patterns.allLink}
-        </Link>
-      </SectionReveal>
-
-      {/* Divider between sections */}
-      <div className="flex justify-center my-12 opacity-40">
-        <ChalkDoodle type="divider" color="#52525b" />
-      </div>
-
-      {/* Recent writing */}
-      <SectionReveal className="mb-20 relative">
-        <h2 className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-6 flex items-center gap-3">
-          <ChalkDoodle type="asterisk" className="opacity-60" />
-          <SketchUnderline seed={23}>{t.writing.heading}</SketchUnderline>
-        </h2>
-
-        <MarginNote position="right" rotate={-2}>
-          {t.writing.marginNote}
-        </MarginNote>
-
-        <p className="text-zinc-400 leading-relaxed mb-6">{t.writing.intro}</p>
-        <ul className="space-y-3">
-          {t.writing.items.map((item) => (
-            <li key={item.href}>
-              <Link
-                href={p(item.href)}
-                className="group block border border-zinc-800 rounded px-4 py-3 hover:border-cyan-700 hover:bg-zinc-900/40 transition-all"
-              >
-                <div className="flex items-baseline justify-between gap-3">
-                  <span className="text-sm font-medium text-zinc-100 group-hover:text-cyan-400 transition-colors">
-                    {item.headline}
-                  </span>
-                  <time
-                    dateTime={item.datePublished}
-                    className="shrink-0 font-mono text-xs text-zinc-500"
-                  >
-                    {item.dateLabel}
-                  </time>
-                </div>
-                <p className="mt-1 text-sm text-zinc-400 leading-relaxed">
-                  {item.summary}
-                </p>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <Link
-          href={p("/patterns")}
-          className="inline-block mt-6 font-mono text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
-        >
-          {t.writing.allLink}
+          {t.work.statusLink}
         </Link>
       </SectionReveal>
 

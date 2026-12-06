@@ -4,29 +4,29 @@ const de: HireDict = {
   meta: {
     title: "Engagiere mich",
     description:
-      "Freelance-Einsatz über Einzelunternehmen, 2-3 Tage pro Woche, 110-130 €/Std. Agenten-Systeme, KI-Automatisierung, Audio/Mobile, EU-konforme Infrastruktur. Auch offen für eine Vollzeitrolle.",
+      "Freelance-Einsatz über Einzelunternehmen, 2-3 Tage pro Woche, €110-130/Std. KI-Automatisierung mit Agenten und Messung von Sprach- und Audioqualität. Auch offen für eine Vollzeitstelle.",
   },
   h1: "Engagiere mich",
   availability: "Verfügbar · 2-3 Tage pro Woche · offen für Vollzeit",
   what: {
     heading: "Was ich für Kunden mache",
-    lead: "Technische Aufgaben, bei denen das Team klein ist – oder bei denen das Team eigentlich nur aus dir besteht. Die Form, in der ich am besten arbeite:",
+    lead: "Aufgaben, bei denen das Team klein ist oder bei denen das Team eigentlich nur aus dir besteht. Ich baue mit einem KI-Coding-Assistenten (Claude Code): Ich lege fest, was gebaut wird, lese und teste, was zurückkommt, und sorge dafür, dass es funktioniert. Ohne diesen Assistenten schreibe ich selbst keinen Code. Wobei ich dir helfe:",
     bullets: [
       {
-        strong: "Agenten-Systeme aufbauen oder erweitern.",
-        body: "Tool-Dispatch, das agentskills.io-Muster, vault-gestütztes Memory, Claude-Tooling, das auch wirklich wartbar bleibt.",
+        strong: "Einen Prozess mit KI-Agenten automatisieren.",
+        body: "Mails, Leads, Berichte, Anbindungen über MCP. So aufgesetzt, dass ein Mensch zustimmt, bevor etwas rausgeht.",
       },
       {
-        strong: "KI-Automatisierung.",
-        body: "Interne Tools, Integrationen, ERP-Erweiterungen, agent-augmented Ops. Python-first.",
+        strong: "Claude Code in deinem Team.",
+        body: "Zeigen, wie man mit einem Coding-Assistenten baut, was man ihm überlässt und was nicht, und wie man prüft, was zurückkommt.",
       },
       {
-        strong: "Echtzeit-Audio und Mobile.",
-        body: "Rust-Audio-Engines mit FFI, plattformübergreifendes Android (NDK), React Native mit Bezahl-Flows. Über zehn Jahre Hintergrund als Audio-Producer, also verstehe ich auch, was ein Musiker oder Producer auf der UI-Seite erwartet.",
+        strong: "Sprach- und Audioqualität messen.",
+        body: "Für Voice-Agenten, Callcenter und Podcasts: Lautheit, Clipping, Rauschen, Aussetzer und was ein Telefoncodec mit Sprache macht. Mit AudioLab.tools und mit gut zehn Jahren Musikproduktion als Ohr.",
       },
       {
-        strong: "EU-konforme Infrastruktur.",
-        body: "Supabase EU, Sentry EU, Disziplin beim Verarbeitungsverzeichnis, DPA-Praxis.",
+        strong: "Technik erklären.",
+        body: "Für Leute, die keine Techniker sind. Das habe ich in Jahren im IT- und Cloud-Support gelernt.",
       },
     ],
   },
@@ -40,7 +40,7 @@ const de: HireDict = {
       },
       {
         label: "Honorar",
-        highlight: "110-130 €/Std. freiberuflich",
+        highlight: "€110-130/Std. freiberuflich",
         body: ". Längere Engagements verhandelbar mit Rabatt.",
       },
       {
@@ -49,15 +49,15 @@ const de: HireDict = {
       },
       {
         label: "Standort",
-        body: "Remote bevorzugt aus Eindhoven. In den ganzen Niederlanden erreichbar für einen Kickoff oder ein kritisches Review.",
+        body: "Remote aus Eindhoven oder vor Ort in der Region.",
       },
       {
-        label: "Stack",
-        body: "Python, Rust, TypeScript, React Native, agentskills.io-Stack (OpenClaw-kompatibel · Multi-Model: Claude / Perplexity / ChatGPT / lokal), Supabase, Stripe.",
+        label: "Wie ich baue",
+        body: "Mit Claude Code. Ich lege fest, was gebaut wird, lese und teste, was zurückkommt. Ohne diesen Assistenten schreibe ich selbst keinen Code.",
       },
       {
         label: "Was ich nicht mache",
-        body: "Reine Beratung ohne Bauen. Generischer CMS-Bau.",
+        body: "Aufträge, für die du jemanden suchst, der selbst, ohne Assistenten, Code schreibt. Generischer CMS-Bau.",
       },
     ],
   },
@@ -70,7 +70,7 @@ const de: HireDict = {
       },
       {
         strong: "Kurzes Gespräch (~30 Min.).",
-        body: "Passt es, scopen wir es. Passt es nicht, sage ich das auch.",
+        body: "Passt es, legen wir den Umfang fest. Passt es nicht, sage ich das auch.",
       },
       {
         strong: "Zuerst eine bezahlte Woche.",

@@ -2,101 +2,95 @@ import type { AiAgentsDict } from "./types";
 
 const de: AiAgentsDict = {
   meta: {
-    title: "KI-Agenten bauen · freiberuflich, Niederlande und EU-remote",
+    title: "KI-Automatisierung mit Agenten · freiberuflich, Eindhoven und EU-remote",
     description:
-      "KI-Agenten-Entwickler für den Mittelstand. LLM-Orchestrierung, Tool-Calling, RAG und Claude API. Produktionsreife Agenten vom Prompt bis zum funktionierenden Teil deines Produkts. Freelance-Einsatz, Eindhoven und EU-remote.",
+      "Einen Prozess mit KI-Agenten automatisieren: Mails, Leads, Berichte, Anbindungen über MCP. Gebaut mit Claude Code, getestet und erklärt von Nathan Renting. Freelance-Einsatz, Eindhoven und EU-remote.",
   },
-  eyebrow: "Leistung · freiberuflicher AI Engineer",
-  h1Lead: "KI-Agenten bauen. ",
-  h1Accent: "Produktion, keine Demo",
+  eyebrow: "Leistung · KI-Automatisierung",
+  h1Lead: "KI-Automatisierung mit Agenten. ",
+  h1Accent: "Mit einem Menschen, der zustimmt",
   h1Tail: ".",
   intro:
-    "Ich baue KI-Agenten-Systeme, die wirklich laufen, end-to-end. LLM-Orchestrierung, Tool-Calling, RAG und die Integration in deinen bestehenden Stack. Solo, aus Eindhoven, verfügbar 2-3 Tage pro Woche für Kunden in den Niederlanden und der EU.",
+    "Ich automatisiere Prozesse mit KI-Agenten, zusammen mit einem KI-Coding-Assistenten (Claude Code). Ich lege fest, was gebaut wird, lese und teste, was zurückkommt, und sorge dafür, dass es für die Menschen funktioniert, die damit arbeiten müssen. Ohne diesen Assistenten schreibe ich selbst keinen Code. Verfügbar 2-3 Tage pro Woche, aus Eindhoven.",
   ctaPrimary: "Call vereinbaren →",
-  ctaSecondary: "ECHO als Referenz ansehen",
+  ctaSecondary: "ECHO ansehen, meinen eigenen Agenten",
   help: {
     heading: "Womit ich helfe",
-    lead: "Die Projekte, bei denen ich den größten Mehrwert schaffe:",
+    lead: "Die Art von Arbeit, bei der ein Agent wirklich Zeit spart:",
     bullets: [
       {
-        strong: "Agenten von Grund auf aufsetzen.",
-        body: "LLM-Orchestrierung · Tool-Calling · Memory-Layer · die gesamte Architektur. Kein Chatbot, der nur redet, sondern ein Agent, der Aufgaben erledigt und dort weitermacht, wo du gestern aufgehört hast.",
+        strong: "Mails und Nachrichten.",
+        body: "Eingehende Mails lesen, sortieren und eine Antwort vorbereiten. Du liest sie und drückst selbst auf Senden.",
       },
       {
-        strong: "Bestehende LLM-Integration verbessern.",
-        body: "Routing zwischen Modellen, niedrigere Kosten, niedrigere Latenz, höhere Zuverlässigkeit. Oft mit Multi-Tier-Fallback und lokalen Modellen für die günstigen Anfragen.",
+        strong: "Leads und Nachverfolgung.",
+        body: "Festhalten, wer was gefragt hat, wer noch eine Antwort bekommen muss und was der nächste Schritt ist.",
       },
       {
-        strong: "RAG auf deinen eigenen Dokumenten aufsetzen.",
-        body: 'Embeddings, Chunking, Retrieval-Strategie, Evaluierung. Kein generisches "Load and Chat", sondern abgestimmt auf deinen Korpus und deine Fragen.',
+        strong: "Berichte.",
+        body: "Zahlen aus ein paar Systemen in einer festen Übersicht zusammenführen, mit Quellenangabe.",
       },
       {
-        strong: "Claude API-Integration.",
-        body: "Tool-Use, MCP-Server, Streaming, Prompt Caching. Für Teams, die von einem Prototyp in die Produktion wollen, ohne in die üblichen Fallstricke zu geraten.",
+        strong: "Anbindungen über MCP.",
+        body: "Einen Agenten mit deinen Mails, deinem Kalender, deinem CRM oder deinen eigenen Systemen arbeiten lassen, nur mit den Rechten, die nötig sind.",
       },
       {
-        strong: "Workflow-Automatisierung mit Agenten.",
-        body: "SDR-Agenten, Support-Flows, Rechnungsverarbeitung, Content-Pipelines. Mit den richtigen Guardrails und Monitoring, damit nichts stillschweigend kaputtgeht.",
+        strong: "Claude Code in deinem Team.",
+        body: "Zeigen, wie man mit einem Coding-Assistenten baut, was man ihm überlässt und wie man prüft, was zurückkommt.",
       },
     ],
   },
   stack: {
-    heading: "Der Stack, zu dem ich greife",
-    leadHighlight: "Der Stack folgt dem Problem",
-    leadAfter:
-      ", aber das ist, was ich in der Praxis bei Agenten-Arbeit am häufigsten anfasse:",
+    heading: "Womit ich arbeite",
+    leadHighlight: "Das Werkzeug folgt dem Problem",
+    leadAfter: ". Das nutze ich am meisten:",
     rows: [
       {
-        label: "LLM",
-        body: "Anthropic Claude (Sonnet · Haiku · Opus). Lokal Ollama (Qwen 2.5, Llama 3.2) für günstige Routen und Offline-Fallback.",
+        label: "Bauen",
+        body: "Claude Code. Ich beschreibe, was entstehen soll, lese, was zurückkommt, und teste es.",
       },
       {
-        label: "Backend",
-        body: "Python und FastAPI. Async I/O · Tool-Registry · Streaming. Rust, wo Latenz zählt.",
+        label: "Modelle",
+        body: "Anthropic Claude. Lokale Modelle (Ollama) für einfache Aufgaben, die auf deinem eigenen Rechner bleiben können.",
       },
       {
-        label: "Tooling",
-        body: "Tool-Calling · MCP · agentskills.io-Pattern (OpenClaw-kompatibel). Multi-Tier-Fallback für Produktionszuverlässigkeit.",
+        label: "Anbinden",
+        body: "MCP, damit ein Agent mit bestehenden Systemen arbeiten kann statt daneben.",
       },
       {
-        label: "Memory",
-        body: "Obsidian-Vault als Context-Repository (Letta-Stil), ADD-only-Extraction, optional Qdrant für Vector-Recall.",
-      },
-      {
-        label: "Infra",
-        body: "Supabase EU · Cloudflare R2 · Sentry EU · Stripe. Vercel oder ein eigener VPS mit Coolify, wenn es passt.",
+        label: "Hosting",
+        body: "In der EU, wo es geht: Supabase in Frankfurt, Sentry EU.",
       },
       {
         label: "Nicht",
-        body: "Kein Vendor-Lock-in ohne Grund. Kein LangChain-Spaghetti. Kein Agenten-Framework, wenn 100 Zeilen Python es auch tun.",
+        body: "Kein Agent, der selbstständig mailt, bezahlt oder verschickt, ohne dass ein Mensch zustimmt.",
       },
     ],
   },
   proof: {
-    heading: "Beweis: ECHO",
-    marginNote: "(kein Pitch-Deck, live im Call)",
-    p1: "Ich baue nicht nur für Kunden. Ich baue für mich selbst. ECHO ist mein eigener Agenten-Orchestrator, der täglich auf meinem Schreibtisch läuft. Voice-first, geroutet zwischen lokalem Ollama und Claude, eigenes Gedächtnis in einem Obsidian-Vault, ein Live-HUD mit System-Stats. Zehn Jahre Audio-DNA darunter für die Voice-Ebene.",
-    p2Before: "Was ECHO für die Kundenarbeit beweist: ",
-    p2Highlight:
-      "Ich weiß, wo Agenten in der Produktion kaputtgehen, und wie man das verhindert",
+    heading: "Beispiel: ECHO",
+    marginNote: "(live zu sehen in einem Call)",
+    p1: "Ich nutze selbst jeden Tag einen Agenten. ECHO liest meine Mails und LinkedIn und bereitet Antworten vor. Er verschickt nichts ohne meine Zustimmung. Gebaut mit Claude Code, nur für mich.",
+    p2Before: "Was ECHO mir für die Kundenarbeit beigebracht hat: ",
+    p2Highlight: "Ein Agent ist erst nützlich, wenn du dich traust, ihm zu vertrauen",
     p2After:
-      ". Die Architektur-Entscheidungen, die du früh triffst (Memory-Layer, Routing, Tool-Registry, Fallback-Strategie), bestimmen, ob du in sechs Monaten noch mit der Codebase zufrieden bist oder ob du von vorne anfängst.",
-    link: "→ Über ECHO lesen",
+      ". Deshalb baue ich immer einen Moment ein, an dem ein Mensch mitschaut, und teste mit echten Beispielen, bevor etwas in Gebrauch geht.",
+    link: "→ Status von ECHO und meinen anderen Apps ansehen",
   },
   forWho: {
     heading: "Für wen das am besten funktioniert",
     bullets: [
       {
-        strong: "SaaS-Unternehmen",
-        body: ", die ein KI-Feature in die Produktion bringen wollen, ohne ein festes Team einzustellen. Ein oder zwei Sprints von mir reichen oft, um es zum Laufen zu bringen.",
+        strong: "KMU mit Handarbeit, die liegen bleibt",
+        body: ": Mails, Nachverfolgung, Berichte. Arbeit, für die es kein Team gibt.",
       },
       {
-        strong: "Mittelstand mit interner Automatisierung.",
-        body: " Agenten für Support, Sales-Development, Rechnungsverarbeitung, Content-Flows. Arbeit, die sonst liegen bleibt, weil es kein Team dafür gibt.",
+        strong: "Teams, die mit Claude Code anfangen wollen",
+        body: " und sehen möchten, wie das in der Praxis läuft, auch wo es schiefgeht.",
       },
       {
-        strong: "Solo-Gründer und kleine Teams",
-        body: ", die die KI-Ebene unter ihrem Produkt wollen, aber lieber nicht die gesamte LLM-Ökonomie selbst durchdringen müssen.",
+        strong: "Voice- und Sprachteams",
+        body: ", die wissen wollen, ob ihr Problem im Audio steckt oder im Modell. Das misst AudioLab.tools.",
       },
     ],
   },
@@ -106,21 +100,21 @@ const de: AiAgentsDict = {
     steps: [
       {
         strong: "Eine kurze Mail oder Nachricht.",
-        body: "Was das Problem ist, eine grobe Vorstellung dessen, was du suchst, der Zeithorizont. Ein Absatz reicht.",
+        body: "Was das Problem ist, die grobe Form dessen, was du suchst, der Zeithorizont. Ein Absatz reicht.",
       },
       {
         strong: "Ein Call von 30 Minuten.",
-        body: "Passt es, scopen wir es. Passt es nicht, sage ich das auch. ECHO zeige ich live, wenn du willst.",
+        body: "Passt es, legen wir den Umfang fest. Passt es nicht, sage ich das auch. ECHO zeige ich live, wenn du willst.",
       },
       {
         strong: "Zuerst eine bezahlte Woche.",
-        body: "Für längere Engagements: eine Woche Arbeit, um den Rhythmus zu prüfen, bevor wir weitermachen.",
+        body: "Für längere Aufträge: eine Woche Arbeit, um den Rhythmus zu prüfen, bevor wir weitermachen.",
       },
     ],
   },
   cta: {
     heading: "Bereit loszulegen?",
-    body: "Tarif, Verfügbarkeit und das Formular stehen auf der Hire-Seite. Verfügbar für Kunden in den Niederlanden und EU-remote, 2-3 Tage pro Woche, aus Eindhoven. Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
+    body: "Tarif, Verfügbarkeit und das Formular stehen auf der Hire-Seite. Verfügbar 2-3 Tage pro Woche, remote aus Eindhoven oder vor Ort in der Region. Außerdem bin ich offen für eine Vollzeitstelle im richtigen Team.",
     link: "→ Zu /hire (Tarif + Kontakt)",
   },
 };

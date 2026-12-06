@@ -2,91 +2,117 @@ import type { ProjectsDict } from "./types";
 
 const en: ProjectsDict = {
   meta: {
-    title: "Work",
+    title: "Work and status",
     description:
-      "ECHO: my personal agent orchestrator. AudioLaunch: mobile music studio, live in open beta.",
+      "Nathan Renting's apps with their real status (live, beta, internal or parked) and usage numbers with source and date: AudioLab.tools, the Android labs, Audio-Launch and the games.",
   },
-  h1: "Work",
-  introBefore:
-    "ECHO, TherapyVault, AudioLaunch and FamilyKart are the ones I can show publicly. What's still under NDA: a reusable launch methodology, crystallised while building and launching AudioLaunch. I'm happy to walk you through it on a call. For the engineering patterns that keep recurring across all of them, see ",
-  introLinkLabel: "/patterns",
-  introAfter: ".",
-  cards: {
-    echo: {
-      href: "/projects/echo",
-      title: "ECHO",
-      oneLiner:
-        "My personal agent orchestrator. Multi-brain routing, tool dispatch, vault-backed memory, local + cloud LLM fallback. Built solo for a single user (me), runs every day.",
-      tags: ["Python · FastAPI", "Multi-brain routing", "agentskills.io", "Local LLMs"],
-      status: "In production",
-    },
-    therapyvault: {
-      href: "/projects/therapyvault",
-      title: "TherapyVault",
-      oneLiner:
-        "Secure video platform for therapists and their clients. Therapists upload sessions, with granular per-client access controls, GDPR export and scheduled deletion, MFA for admins. Next.js 15 + Prisma + Cloudflare R2.",
-      tags: ["Next.js 15", "TypeScript", "Auth + MFA", "GDPR", "Stripe / Mollie"],
-      status: "v0.1 RC",
-    },
+  h1: "Work and status",
+  intro:
+    "What of mine is running today, with the real status: live (for everyone), beta (public, but still in testing), internal (only an internal test or only for me) or parked (online, but not being worked on).",
+  howBuilt:
+    "Everything below was built with an AI coding assistant (Claude Code). I decide what gets built, read what comes back and test it. Without that assistant I don't write code myself.",
+  asOfLabel: "As of 6 December 2026",
+  statusLabels: {
+    live: "Live",
+    beta: "Beta",
+    intern: "Internal",
+    geparkeerd: "Parked",
+  },
+  groups: {
     audiolab: {
-      href: "/projects/audiolab",
-      title: "AudioLab.tools",
-      oneLiner:
-        "Independent measurement lab for audio. 160 lenses, each with a status and a margin where one was measured. Seven free labs in your browser, a hosted API and an MCP server for your pipeline or AI agent, in four languages. Astro + React + Tailwind v4.",
-      tags: ["Astro", "Measurement lab", "API + MCP", "DSP"],
-      status: "Live",
-      externalUrl: "https://audiolab.tools",
+      heading: "AudioLab.tools",
+      body: "An independent audio lab from Eindhoven. It measures what a recording shows: loudness and true peak, clipping, noise, dropouts, the bandwidth that's really in the file and how speech holds up through a phone codec. Every result comes with the rule it was checked against and the number.",
+    },
+    labs: {
+      heading: "Android labs on Google Play",
+      body: "Separate AudioLab measurement apps for your phone.",
     },
     audiolaunch: {
-      href: "/projects/audiolaunch",
-      title: "AudioLaunch",
-      oneLiner:
-        "Mobile music studio (Studio) plus Resonara, a gamified world that teaches sound design as you play. Custom native Rust audio engine for low-latency DSP on Android (NDK + JNI + React Native FFI). Eight years solo-built, now in public open beta.",
-      tags: ["React Native", "Rust · custom audio engine", "Android NDK", "Mobile DAW"],
-      status: "Live · open beta",
-      externalUrl: "https://audio-launch.com",
+      heading: "Audio-Launch",
+      body: "A mobile music studio, with Resonara: a game world where you learn sound design.",
     },
-    captioncompass: {
-      href: "/projects/captioncompass",
-      title: "CaptionCompass",
-      oneLiner:
-        "Accessibility app for deaf and hard-of-hearing Android users. Live captions always visible; a directional hint toward the speaker appears only when it's reliable. Kotlin + Jetpack Compose + stereo AAudio + GCC-PHAT DoA.",
-      tags: ["Android", "Kotlin", "Jetpack Compose", "Accessibility", "DSP"],
-      status: "MVP scaffold · Phase 1",
+    echo: {
+      heading: "My own agent",
+      body: "What I use myself every day.",
     },
-    photoflow: {
-      href: "/projects/photoflow",
-      title: "PhotoFlow",
-      oneLiner:
-        "From edited photo to online presence in under 30 seconds, for professional photographers. Lightroom plugin + Tauri desktop + cloud publishing stack. Multi-agent architecture (Vision / Copy / Publishing / Analytics).",
-      tags: ["Tauri", "Lightroom plugin", "Multi-agent", "Photography"],
-      status: "Pre-dev · vision locked",
-    },
-    familykart: {
-      href: "/projects/familykart",
-      title: "FamilyKart",
-      oneLiner:
-        "Mario Kart for my kids. Custom 3D engine on top of Three.js, AI opponents, power-ups, chase camera. Electron desktop app. A side project that runs alongside the serious work.",
-      tags: ["Electron", "Three.js", "3D", "Side project"],
-      status: "In development",
+    games: {
+      heading: "Games",
+      body: "Small games, released under NR-tainment.",
     },
   },
-  stealth: {
-    label: "Stealth",
-    marginNote: "(under NDA. I can say more on a call)",
-    method: {
-      category: "Stealth · methodology",
-      status: "In use · 2025–now · NDA",
-      part1: "A reusable ",
-      redacted1: "launch approach",
-      part2:
-        " for indie and stealth products heading toward public release. Crystallized while building and launching AudioLaunch. ",
-      redacted2:
-        "Tools, sequencing, a custom content pipeline, social syndication.",
-      part3:
-        " Now being applied to the next project. More than a list of tactics, less than a public framework.",
+  apps: {
+    audiolabLabs:
+      "Seven free checks that run in your browser. Your audio stays on your own device.",
+    audiolabApi:
+      "The same measurements as a hosted API, with a free tier and paid plans.",
+    audiolabMcp:
+      "A hosted MCP endpoint, so an AI agent can use AudioLab as a tool.",
+    audiolabNpm:
+      "The MCP server as an npm package for Claude, Cursor and other clients.",
+    audiolabPypi: "Python package for the API, since 12 October 2026.",
+    audiolabLive: "A live monitor on the command line. Still in beta.",
+    levellab: "Loudness meter (LUFS). On Google Play, actively being worked on.",
+    roomlab: "Acoustics and reverb (RT60). On Google Play, actively being worked on.",
+    noiselab: "Sound level meter. On Google Play, actively being worked on.",
+    tunelab: "Chromatic tuner. On Google Play, actively being worked on.",
+    miclab: "Microphone check. On Google Play, but not being worked on.",
+    signallab: "Tone generator. On Google Play, but not being worked on.",
+    skilllab: "Ear training. On Google Play, but not being worked on.",
+    hearlab: "Hearing check for audiology practices. Only in an internal test, not published.",
+    audiolaunch:
+      "Open test on Google Play, anyone can join. The website is live.",
+    echo: "Reads through my email and LinkedIn and drafts replies. Sends nothing without my approval. Only for me.",
+    scalo: "Vocal range test. Open test on Google Play.",
+    sssst: "Internal test on Google Play.",
+    hitmaker: "Runs locally only, not yet published.",
+  },
+  numbers: {
+    heading: "Usage and growth",
+    intro:
+      "Only numbers from real sources, each with source and date. Nothing is estimated. Small numbers are listed too.",
+    partialNote: "* month not yet complete",
+    sourceLabel: "Source",
+    countedLabel: "Counted on",
+    methodLabel: "How counted",
+    rows: {
+      audiolabAccounts: {
+        label: "AudioLab: new accounts per month",
+        method:
+          "Sign-ups per calendar month in the account database. Our two own accounts are excluded. A test account on a different email address may still be included.",
+      },
+      audiolabApiExternal: {
+        label: "AudioLab API: analyses by external accounts, last 30 days",
+        method:
+          "At least 60 analyses, from 16 external accounts (6 November to 6 December). Not counted: 194 analyses from our own accounts and keys, including keys created from our own IP address, and 296 analyses via manually issued keys that we can't attribute to anyone with certainty.",
+      },
+      audiolabLabSessions: {
+        label: "AudioLab browser labs: visits with a measurement result per month",
+        method:
+          "Visits in which someone completed a measurement in the browser. Test accounts are excluded. We don't show page views or visitors: the site measures without cookies, so those can't be counted reliably.",
+      },
+      labsInstalls: {
+        label: "Android labs: new installs per month (all eight labs combined)",
+        method:
+          "New installs per device from the Google Play monthly reports. November runs up to and including 18 November. On 18 November the labs were on 969 devices.",
+      },
+      audiolaunchInstalls: {
+        label: "Audio-Launch: new installs per month (open test)",
+        method:
+          "New installs per device from the Google Play monthly reports. November runs up to and including 18 November. On 18 November the app was on 271 devices.",
+      },
+      npmMcp: {
+        label: "npm: downloads of @audiolabtools/mcp-server per month",
+        method:
+          "The npm registry download count. These are downloads, not users: bots, mirrors, CI and our own installs are included.",
+      },
+      pypi: {
+        label: "PyPI: downloads of audiolabtools per month",
+        method:
+          "pypistats.org, without mirrors. October starts on 12 October, the day of the first release. Here too: downloads, not users.",
+      },
     },
-    note: "I'm happy to go through this project in detail on a call. If it clicks, we take it further under MNDA.",
+    omitted:
+      "Deliberately not shown: numbers for the games (too small, or only an internal test), for HearLab and ECHO (internal) and older retention numbers for Audio-Launch.",
   },
 };
 

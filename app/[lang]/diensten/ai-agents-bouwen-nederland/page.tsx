@@ -60,7 +60,7 @@ export default async function AiAgentsBouwenPage({
       "AI agent ontwikkelaar Nederland",
     ],
     description:
-      "Productie-ready AI agent systemen bouwen voor het MKB en SaaS. LLM-orchestratie, tool-calling, RAG, Claude API integratie. Solo, EU remote, 2-3 dagen per week.",
+      "AI-automatiseringen met agents voor het MKB: mail, leads, rapportages en koppelingen via MCP. Gebouwd met een AI-codeerassistent (Claude Code), getest en uitgelegd door Nathan. EU remote, 2-3 dagen per week.",
     inLanguage: HREFLANG[locale],
     provider: {
       "@type": "Person",
@@ -91,11 +91,9 @@ export default async function AiAgentsBouwenPage({
       "@type": "OfferCatalog",
       name: "AI agent diensten",
       itemListElement: [
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "LLM-orchestratie" } },
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Tool-calling en MCP integratie" } },
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "RAG (Retrieval-Augmented Generation)" } },
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Claude API integratie" } },
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Multi-LLM routing (lokaal + cloud)" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Procesautomatisering met AI-agents" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Koppelingen via MCP" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Claude Code in je team" } },
       ],
     },
   };
@@ -129,7 +127,7 @@ export default async function AiAgentsBouwenPage({
           {t.ctaPrimary}
         </Link>
         <Link
-          href={p("/projects/echo")}
+          href={p("/projects#echo")}
           className="font-mono text-sm border border-zinc-700 text-zinc-200 px-4 py-2 rounded hover:border-cyan-400 hover:text-cyan-400 transition-colors"
         >
           {t.ctaSecondary}
@@ -194,7 +192,7 @@ export default async function AiAgentsBouwenPage({
         </p>
 
         <Link
-          href={p("/projects/echo")}
+          href={p("/projects#echo")}
           className="inline-block mt-2 font-mono text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
         >
           {t.proof.link}

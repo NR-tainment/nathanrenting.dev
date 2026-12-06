@@ -1,190 +1,111 @@
 import type { HomeDict } from "./types";
 
-// FR home dictionary. Produced in the fan-out against the same HomeDict
-// contract as NL (source) and EN (reference). Same JSX/structure — only the
-// human-readable strings differ.
+// FR home dictionary. Translated from NL (source of truth) against the same
+// HomeDict contract. Same JSX/structure, only the human-readable strings differ.
 const fr: HomeDict = {
   meta: {
-    title: "Nathan Renting · développeur agents IA & audio temps réel",
-    description:
-      "Solo dev d'Eindhoven (NL) : conçoit des systèmes d'agents IA (orchestration LLM, tool-calling, RAG) et des moteurs audio temps réel. Disponible en freelance / indépendant. Aussi disponible pour un poste à temps plein.",
+    title: "Nathan Renting · automatisation IA (agents) · qualité de la voix et de l'audio",
   },
   hero: {
-    availability: "Disponible · 2-3 jours/semaine en freelance · ou à temps plein",
-    headlineLead: "Solo dev avec un ",
-    headlineUnderline: "background audio",
-    headlineAfterDoodle: ". ",
-    headlineAccent1: "Systèmes d'agents",
-    headlineMid: ", ",
-    headlineAccent2: "audio temps réel",
-    headlineTail: ", et la technique derrière.",
+    availability: "Disponible · freelance 2-3 jours par semaine · ouvert à un temps plein",
+    headlineLead: "L'automatisation IA avec des ",
+    headlineUnderline: "agents.",
+    headlineAfterDoodle: " ",
+    headlineAccent1: "Mesurer la qualité",
+    headlineMid: " ",
+    headlineAccent2: "de la voix et de l'audio",
+    headlineTail: ". Depuis Eindhoven.",
     intro:
-      "D'abord douze ans dans le divertissement et la production audio, puis de plus en plus sérieusement dans l'ingénierie en solo. Aujourd'hui je construis de l'orchestration d'agents, des moteurs audio et la technique qui les soutient. En solo, augmenté par l'IA, depuis Eindhoven.",
-    ctaPrimary: "Voir le travail →",
-    ctaSecondary: "Travaillons ensemble",
-    marginNote: "(portfolio whiteboard. patterns et projets plus bas)",
+      "Je construis avec un assistant de code IA (Claude Code). Je décide de ce qui est construit, je lis ce qui en ressort et je le teste. Sans cet assistant, je n'écris pas de code moi-même. C'est ainsi qu'est né AudioLab.tools, un labo audio indépendant avec des comptes, une API et un serveur MCP, ainsi que des applis Android sur Google Play.",
+    ctaPrimary: "Voir ce qui tourne →",
+    ctaSecondary: "Engage-moi",
+    marginNote: "(statut et chiffres sur la page travaux)",
   },
   work: {
-    heading: "Le travail que je peux montrer",
-    marginNote: "(le reste est sous NDA. demandez)",
-    ndaNote: "Ce qui est sous NDA, je peux le détailler lors d'un appel.",
+    heading: "Ce qui tourne",
+    marginNote: "(vrai statut, pas une roadmap)",
+    statusLink: "→ Toutes les applis avec statut et chiffres d'utilisation",
   },
   projects: {
-    echo: {
-      href: "/projects/echo",
-      title: "ECHO",
-      oneLiner:
-        "Mon propre orchestrateur d'agents. Local, voice-first, avec un vault Obsidian comme mémoire. Routage multi-brain, tool-dispatch, fallback IA à trois niveaux. Utilisé au quotidien.",
-      tags: ["Python · FastAPI", "Routage multi-brain", "agentskills.io", "LLM locaux"],
-      status: "En production",
-    },
-    therapyvault: {
-      href: "/projects/therapyvault",
-      title: "TherapyVault",
-      oneLiner:
-        "Plateforme vidéo sécurisée pour thérapeutes ↔ clients. Contrôles d'accès granulaires, export RGPD, MFA. Next.js 15 + Prisma + Cloudflare R2.",
-      tags: ["Next.js 15", "Auth + MFA", "RGPD"],
-      status: "v0.1 RC",
-    },
     audiolab: {
-      href: "/projects/audiolab",
+      href: "/projects#audiolab",
       title: "AudioLab.tools",
       oneLiner:
-        "Laboratoire de mesure indépendant pour l'audio : 160 lentilles avec statut, sept labs gratuits dans le navigateur, une API hébergée et un serveur MCP, en quatre langues.",
-      tags: ["Astro", "Labo de mesure", "API + MCP"],
+        "Labo audio indépendant. Des vérifications gratuites dans ton navigateur, une API, un serveur MCP et des paquets sur npm et PyPI. Il mesure ce que montre un enregistrement et s'il respecte ta spec.",
+      tags: ["Labs navigateur", "API", "MCP"],
       status: "En ligne",
       externalUrl: "https://audiolab.tools",
     },
-    audiolaunch: {
-      href: "/projects/audiolaunch",
-      title: "AudioLaunch",
+    labs: {
+      href: "/projects#labs",
+      title: "Labs Android",
       oneLiner:
-        "Studio de musique mobile + Resonara (sound design gamifié). Moteur audio Rust maison pour du DSP low-latency sur Android. Construit en solo depuis huit ans, désormais en open beta publique.",
-      tags: ["React Native", "Moteur audio Rust", "Mobile DAW"],
-      status: "En ligne · open beta",
+        "Les applis de mesure d'AudioLab sur Google Play. LevelLab, RoomLab, NoiseLab et TuneLab sont en ligne et en développement. MicLab, SignalLab et SkillLab sont en ligne mais en pause.",
+      tags: ["Android", "Google Play"],
+      status: "En ligne",
+    },
+    audiolaunch: {
+      href: "/projects#audiolaunch",
+      title: "Audio-Launch",
+      oneLiner:
+        "Studio de musique mobile avec Resonara, un monde de jeu où tu apprends le sound design. Test ouvert sur Google Play.",
+      tags: ["Android", "Musique"],
+      status: "Bêta",
       externalUrl: "https://audio-launch.com",
     },
-    captioncompass: {
-      href: "/projects/captioncompass",
-      title: "CaptionCompass",
+    echo: {
+      href: "/projects#echo",
+      title: "ECHO",
       oneLiner:
-        "Application d'accessibilité pour les utilisateurs Android sourds et malentendants. Sous-titres en direct + direction d'arrivée du son (uniquement si fiable). Kotlin + Compose + GCC-PHAT.",
-      tags: ["Android", "Kotlin", "Accessibilité", "DSP"],
-      status: "Squelette MVP",
+        "Mon propre agent. Il lit mes mails et LinkedIn et prépare des réponses. Il n'envoie rien sans mon accord.",
+      tags: ["Agents", "MCP"],
+      status: "Interne",
     },
-    photoflow: {
-      href: "/projects/photoflow",
-      title: "PhotoFlow",
+    games: {
+      href: "/projects#games",
+      title: "Jeux",
       oneLiner:
-        "De la photo retouchée à la mise en ligne en 30 secondes. Plugin Lightroom + bureau Tauri + pipeline de publication multi-agent pour photographes.",
-      tags: ["Tauri", "Plugin Lightroom", "Multi-agent"],
-      status: "Pré-dev",
+        "Scalo (test de tessiture vocale, test ouvert sur Google Play), Sssst (test interne) et Hitmaker (pas encore publié).",
+      tags: ["Android", "Jeux"],
+      status: "Bêta · interne",
     },
-    familykart: {
-      href: "/projects/familykart",
-      title: "FamilyKart",
-      oneLiner:
-        "Mario Kart pour mes enfants. Moteur 3D maison au-dessus de Three.js, adversaires IA, power-ups, caméra de poursuite. Application de bureau Electron.",
-      tags: ["Electron", "Three.js", "Projet perso"],
-      status: "En développement",
-    },
-  },
-  stealth: {
-    label: "Stealth",
-    method: {
-      category: "Stealth · méthode",
-      status: "En application · NDA",
-      part1: "Une ",
-      redacted1: "approche de lancement",
-      part2: " réutilisable, cristallisée en construisant et en lançant AudioLaunch.",
-      redacted2: " Outils, séquençage et pipeline de contenu maison.",
-      part3: " En application sur le projet suivant.",
-    },
-  },
-  patterns: {
-    heading: "Patterns",
-    marginNote: "(lis ce qui t'intéresse, pas de devoirs)",
-    intro:
-      "Des décisions d'ingénierie rencontrées en chemin. Des writeups courts, ~3-5 min chacun.",
-    links: [
-      { href: "/patterns/multi-brain-routing", label: "Routage LLM multi-brain" },
-      { href: "/patterns/three-tier-fallback", label: "Fallback IA à trois niveaux" },
-      { href: "/patterns/real-time-audio-rust", label: "Audio temps réel en Rust" },
-      { href: "/patterns/cross-arch-android", label: "Builds Android cross-architecture" },
-      { href: "/patterns/eu-first-infrastructure", label: "Infrastructure EU-first" },
-      { href: "/patterns/agentskills-implementation", label: "Implémentation agentskills.io" },
-    ],
-    allLink: "→ Tous les patterns",
-  },
-  writing: {
-    heading: "Sur le terrain",
-    marginNote: "(derniers writeups, datés)",
-    intro:
-      "Les travaux les plus récents que j'ai documentés en public : de courts writeups tirés de projets réels, pas d'un calendrier éditorial.",
-    items: [
-      {
-        href: "/patterns/multi-brain-routing",
-        headline: "Routage LLM multi-cerveaux",
-        summary:
-          "D'abord des heuristiques peu coûteuses, un classifieur LLM en fallback. Choisir le bon palier de modèle par requête sans brûler ni le budget ni la qualité.",
-        datePublished: "2026-06-20",
-        dateLabel: "20 juin 2026",
-      },
-      {
-        href: "/patterns/three-tier-fallback",
-        headline: "Fallback IA à trois niveaux",
-        summary:
-          "Claude → règles → codé en dur. Un pattern de dégradation qui maintient le produit en marche quand l'API ne répond plus.",
-        datePublished: "2026-06-20",
-        dateLabel: "20 juin 2026",
-      },
-      {
-        href: "/patterns/real-time-audio-rust",
-        headline: "Audio temps réel en Rust",
-        summary:
-          "Buffers circulaires lock-free, chemins audio sans allocation, patterns FFI. Pourquoi Rust tient l'échéance du temps réel.",
-        datePublished: "2026-06-20",
-        dateLabel: "20 juin 2026",
-      },
-    ],
-    allLink: "→ Tous les patterns",
   },
   bring: {
-    heading: "Ce que j'apporte",
-    highlight: "Combo étrange",
+    heading: "Comment je travaille",
+    highlight: "Honnête dès le départ",
     body:
-      " : plus de dix ans d'ADN audio et quelqu'un qui construit et utilise des systèmes d'agents au quotidien. Pour les produits audio, je suis dans les deux mondes à la fois. Pour l'ingénierie IA pure, je maîtrise parfaitement l'outillage. Opérationnel tout de suite. Pas d'équipe. Sans chichis.",
+      " : je construis avec Claude Code, et je préfère le dire tout de suite. Mon travail, c'est tout ce qu'il faut autour : décider de ce qui est construit, lire et tester ce qui en ressort, et faire en sorte que ça marche pour les gens qui doivent s'en servir. Expliquer la technique à des gens qui ne sont pas techniciens, je l'ai appris pendant des années de support IT et cloud. L'audio, je le connais grâce à plus de dix ans de production musicale.",
   },
   faqHeading: "Questions fréquentes",
   faq: [
     {
       q: "Que fait Nathan Renting ?",
-      a: "Je suis un développeur solo d'Eindhoven qui conçoit des systèmes d'agents IA (orchestration LLM, tool-calling, RAG) et des moteurs audio temps réel, du prototype à la production.",
+      a: "Je construis des automatisations IA avec des agents et je mesure la qualité de la voix et de l'audio, pour des agents vocaux, des centres d'appels et des podcasts. Je suis le fondateur d'AudioLab.tools, un labo audio indépendant basé à Eindhoven.",
     },
     {
-      q: "Nathan est-il disponible pour des missions en freelance / indépendant ?",
-      a: "Oui. Je suis disponible en freelance, 2-3 jours par semaine, en remote dans l'UE. Je suis basé à Eindhoven et joignable dans toute la NL pour un kickoff ou une revue critique. Je suis aussi disponible pour un poste à temps plein dans la bonne équipe.",
+      q: "Nathan écrit-il du code lui-même ?",
+      a: "Non. Je construis avec un assistant de code IA (Claude Code). Je décide de ce qui est construit, je lis et teste ce qui en ressort et je fais en sorte que ça marche. Sans cet assistant, je n'écris pas de code moi-même.",
     },
     {
-      q: "Quelles technologies Nathan utilise-t-il ?",
-      a: "Pour les agents IA, je privilégie Python, FastAPI, Claude API, MCP, LangGraph et RAG. Pour l'audio temps réel : Rust, Kotlin, Android NDK et DSP. Pour le produit : Next.js, TypeScript et React Native.",
+      q: "Nathan est-il disponible en freelance / indépendant ?",
+      a: "Oui. Je suis disponible en freelance, 2-3 jours par semaine, en remote ou sur site dans la région d'Eindhoven. Je suis aussi ouvert à un poste à temps plein dans la bonne équipe.",
+    },
+    {
+      q: "Sur quoi Nathan peut-il aider ?",
+      a: "Automatiser un processus avec des agents IA : mails, leads, rapports et connexions via MCP. Mesurer la qualité de la voix et de l'audio pour des agents vocaux, des centres d'appels et des podcasts. Et expliquer la technique à des gens qui ne sont pas techniciens.",
+    },
+    {
+      q: "Où en sont les applis de Nathan ?",
+      a: "La page travaux donne pour chaque appli le vrai statut (en ligne, bêta, interne ou en pause) et les chiffres d'utilisation, toujours avec la source et la date.",
     },
     {
       q: "Combien coûte l'engagement de Nathan ?",
-      a: "À titre indicatif, €110-130 de l'heure. Je garde les tarifs au projet négociables selon la portée et la durée.",
-    },
-    {
-      q: "Nathan travaille-t-il en remote ou sur site ?",
-      a: "Je préfère le remote au sein de l'UE. Le sur-site aux Pays-Bas est possible pour un kickoff ou une revue critique.",
-    },
-    {
-      q: "Qu'est-ce qui rend le profil de Nathan unique ?",
-      a: "Je combine plus de 10 ans de background audio et DSP avec la construction quotidienne de systèmes d'agents. Pour les produits audio-IA, je suis dans les deux mondes à la fois.",
+      a: "À titre indicatif, 110-130 € de l'heure. Les prix au projet restent négociables, selon la portée et la durée.",
     },
   ],
   cta: {
     body:
-      "Ouvert aux missions en freelance / indépendant, 2-3 jours par semaine. Remote de préférence depuis Eindhoven, joignable dans toute la NL pour un kickoff ou une revue critique. Je suis aussi disponible pour un poste à temps plein dans la bonne équipe.",
+      "Ouvert aux missions en freelance, 2-3 jours par semaine. En remote depuis Eindhoven, ou sur site dans la région. Je suis aussi ouvert à un poste à temps plein dans la bonne équipe.",
     link: "→ Comment m'engager",
   },
 };

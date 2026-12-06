@@ -9,7 +9,6 @@ export type CommonDict = {
     home: string;
     work: string;
     services: string;
-    patterns: string;
     about: string;
     hire: string;
   };

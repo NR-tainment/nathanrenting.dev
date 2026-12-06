@@ -2,101 +2,95 @@ import type { AiAgentsDict } from "./types";
 
 const en: AiAgentsDict = {
   meta: {
-    title: "Building AI agents · freelance, Netherlands and EU remote",
+    title: "AI automation with agents · freelance, Eindhoven and EU remote",
     description:
-      "AI agent developer for SMEs. LLM orchestration, tool-calling, RAG and the Claude API. Production agents from prompt to a working part of your product. Freelance hire, Eindhoven and EU remote.",
+      "Automating a process with AI agents: email, leads, reports, integrations via MCP. Built with Claude Code, tested and explained by Nathan Renting. Freelance (ZZP) hire, Eindhoven and EU remote.",
   },
-  eyebrow: "Service · freelance AI engineer",
-  h1Lead: "Building AI agents. ",
-  h1Accent: "Production, not demo",
+  eyebrow: "Service · AI automation",
+  h1Lead: "AI automation with agents. ",
+  h1Accent: "With a person who approves",
   h1Tail: ".",
   intro:
-    "I build AI agent systems that actually run, end-to-end. LLM orchestration, tool-calling, RAG, and the integration into your existing stack. Solo, from Eindhoven, available 2-3 days a week for clients in the Netherlands and the EU.",
+    "I automate processes with AI agents, together with an AI coding assistant (Claude Code). I decide what gets built, read and test what comes back and make sure it works for the people who have to use it. Without that assistant I don't write code myself. Available 2-3 days per week, from Eindhoven.",
   ctaPrimary: "Book a call →",
-  ctaSecondary: "See ECHO as a reference",
+  ctaSecondary: "See ECHO, my own agent",
   help: {
     heading: "What I help with",
-    lead: "The projects where I add the most value:",
+    lead: "The kind of work where an agent really saves time:",
     bullets: [
       {
-        strong: "Standing up an agent from scratch.",
-        body: "LLM orchestration · tool-calling · memory layer · the whole architecture. Not a chatbot that only talks, but an agent that gets tasks done and picks up where you left off yesterday.",
+        strong: "Email and messages.",
+        body: "Reading through incoming email, sorting it and drafting a reply. You read it and press send yourself.",
       },
       {
-        strong: "Improving an existing LLM integration.",
-        body: "Routing between models, lower costs, lower latency, higher reliability. Often with multi-tier fallback and local models for the cheap queries.",
+        strong: "Leads and follow-up.",
+        body: "Keeping track of who asked what, who still needs an answer and what the next step is.",
       },
       {
-        strong: "Setting up RAG on your own documents.",
-        body: 'Embeddings, chunking, retrieval strategy, evaluation. No generic "load and chat". Configured for your corpus and your questions.',
+        strong: "Reports.",
+        body: "Pulling numbers from a few systems into a fixed overview, with the source alongside.",
       },
       {
-        strong: "Claude API integration.",
-        body: "Tool-use, MCP servers, streaming, prompt caching. For teams that want to go from a prototype to production without running into the usual pitfalls.",
+        strong: "Integrations via MCP.",
+        body: "Letting an agent work with your email, calendar, CRM or your own systems, with only the permissions it needs.",
       },
       {
-        strong: "Workflow automation with agents.",
-        body: "SDR agents, support flows, invoice processing, content pipelines. With the right guardrails and monitoring so it doesn't quietly break.",
+        strong: "Claude Code in your team.",
+        body: "Showing how to build with a coding assistant, what you leave to it and how you check what comes back.",
       },
     ],
   },
   stack: {
-    heading: "The stack I reach for",
-    leadHighlight: "Stack follows the problem",
-    leadAfter:
-      ", but this is what I touch most in practice for agent work:",
+    heading: "What I work with",
+    leadHighlight: "The tools follow the problem",
+    leadAfter: ". This is what I use most:",
     rows: [
       {
-        label: "LLM",
-        body: "Anthropic Claude (Sonnet · Haiku · Opus). Local Ollama (Qwen 2.5, Llama 3.2) for cheap routes and offline fallback.",
+        label: "Building",
+        body: "Claude Code. I describe what needs to happen, read what comes back and test it.",
       },
       {
-        label: "Backend",
-        body: "Python and FastAPI. Async I/O · tool registry · streaming. Rust where latency matters.",
+        label: "Models",
+        body: "Anthropic Claude. Local models (Ollama) for simple tasks that can stay on your own machine.",
       },
       {
-        label: "Tooling",
-        body: "Tool-calling · MCP · the agentskills.io pattern (OpenClaw-compatible). Multi-tier fallback for production reliability.",
+        label: "Connecting",
+        body: "MCP, so an agent can work with existing systems instead of next to them.",
       },
       {
-        label: "Memory",
-        body: "Obsidian vault as a context repository (Letta-style), ADD-only extraction, optional Qdrant for vector recall.",
-      },
-      {
-        label: "Infra",
-        body: "Supabase EU · Cloudflare R2 · Sentry EU · Stripe. Vercel or a self-hosted VPS with Coolify when it fits.",
+        label: "Hosting",
+        body: "In the EU where possible: Supabase in Frankfurt, Sentry EU.",
       },
       {
         label: "Not",
-        body: "No vendor lock-in without a reason. No LangChain spaghetti. No agent framework when 100 lines of Python will do.",
+        body: "No agent that emails, pays or sends anything on its own without a person approving.",
       },
     ],
   },
   proof: {
-    heading: "Proof: ECHO",
-    marginNote: "(no pitch deck, live in a call)",
-    p1: "I don't only build for clients. I build for myself. ECHO is my own agent orchestrator that runs on my desk every day. Voice-first, routed between local Ollama and Claude, its own memory in an Obsidian vault, a live HUD with system stats. Ten years of audio DNA underneath for the voice layer.",
-    p2Before: "What ECHO proves for client work: ",
-    p2Highlight:
-      "I know where agents break in production, and how to prevent it",
+    heading: "Example: ECHO",
+    marginNote: "(you can see it live in a call)",
+    p1: "I use an agent myself every day. ECHO reads through my email and LinkedIn and drafts replies. It sends nothing without my approval. Built with Claude Code, only for me.",
+    p2Before: "What ECHO taught me for client work: ",
+    p2Highlight: "an agent is only useful if you dare to trust it",
     p2After:
-      ". The architecture choices you make early (memory layer, routing, tool registry, fallback strategy) decide whether you're still happy with the codebase six months from now, or whether you start over.",
-    link: "→ Read about ECHO",
+      ". That's why I always build in a moment where a person checks, and I test with real examples before anything goes into use.",
+    link: "→ See the status of ECHO and my other apps",
   },
   forWho: {
     heading: "Who this works best for",
     bullets: [
       {
-        strong: "SaaS companies",
-        body: " that want to get an AI feature into production without hiring a permanent team. One or two sprints from me is often enough to get it working.",
+        strong: "Small businesses with manual work that piles up",
+        body: ": email, follow-up, reports. Work there's no team for.",
       },
       {
-        strong: "SMEs with internal automation.",
-        body: " Agents for support, sales development, invoice processing, content flows. Work that otherwise stays on the shelf because there's no team for it.",
+        strong: "Teams that want to start with Claude Code",
+        body: " and want to see how that goes in practice, including where it goes wrong.",
       },
       {
-        strong: "Solo founders and small teams",
-        body: " that want the AI layer under their product, but would rather not figure out the whole LLM economy themselves.",
+        strong: "Voice and speech teams",
+        body: " that want to know whether their problem is in the audio or in the model. That's what AudioLab.tools measures.",
       },
     ],
   },
@@ -114,13 +108,13 @@ const en: AiAgentsDict = {
       },
       {
         strong: "One paid week first.",
-        body: "For longer engagements: one week of work to check the rhythm before we go further.",
+        body: "For longer jobs: one week of work to check the rhythm before we go further.",
       },
     ],
   },
   cta: {
     heading: "Ready to start?",
-    body: "Rate, availability and the form are on the hire page. Available for clients in the Netherlands and EU remote, 2-3 days a week, from Eindhoven. I'm also open to a full-time role at the right team.",
+    body: "Rate, availability and the form are on the hire page. Available 2-3 days per week, remote from Eindhoven or on-site in the region. I'm also open to a full-time role at the right team.",
     link: "→ To /hire (rate + contact)",
   },
 };

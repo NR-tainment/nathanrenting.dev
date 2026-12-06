@@ -2,91 +2,117 @@ import type { ProjectsDict } from "./types";
 
 const nl: ProjectsDict = {
   meta: {
-    title: "Werk",
+    title: "Werk en status",
     description:
-      "ECHO: mijn persoonlijke agent-orchestrator. AudioLaunch: mobiele muziekstudio, live in open beta.",
+      "De apps van Nathan Renting met hun echte status (live, beta, intern of geparkeerd) en gebruikscijfers met bron en datum: AudioLab.tools, de Android-labs, Audio-Launch en de games.",
   },
-  h1: "Werk",
-  introBefore:
-    "ECHO, TherapyVault, AudioLaunch en FamilyKart kan ik publiek laten zien. Wat nog onder NDA staat: een herbruikbare launch-methodiek, uitgekristalliseerd tijdens de AudioLaunch-launch. Daar praat ik graag over op een call. Voor de engineering-patronen die overal terugkomen, zie ",
-  introLinkLabel: "/patterns",
-  introAfter: ".",
-  cards: {
-    echo: {
-      href: "/projects/echo",
-      title: "ECHO",
-      oneLiner:
-        "Mijn persoonlijke agent-orchestrator. Multi-brain routing, tool-dispatch, vault-backed memory, lokale + cloud LLM-fallback. Solo gebouwd voor één gebruiker (mezelf), draait dagelijks.",
-      tags: ["Python · FastAPI", "Multi-brain routing", "agentskills.io", "Lokale LLMs"],
-      status: "In productie",
-    },
-    therapyvault: {
-      href: "/projects/therapyvault",
-      title: "TherapyVault",
-      oneLiner:
-        "Beveiligd video-platform voor therapeuten en hun cliënten. De therapeut uploadt sessies, granulaire access-controls per cliënt, GDPR-export en geplande verwijdering, MFA voor admins. Next.js 15 + Prisma + Cloudflare R2.",
-      tags: ["Next.js 15", "TypeScript", "Auth + MFA", "GDPR", "Stripe / Mollie"],
-      status: "v0.1 RC",
-    },
+  h1: "Werk en status",
+  intro:
+    "Wat er vandaag van mij draait, met de echte status: live (voor iedereen), beta (publiek, maar nog in test), intern (alleen een interne test of alleen voor mezelf) of geparkeerd (staat online, maar er wordt niet aan gebouwd).",
+  howBuilt:
+    "Alles hieronder is gebouwd met een AI-codeerassistent (Claude Code). Ik bepaal wat er gebouwd wordt, lees wat terugkomt en test het. Zonder die assistent schrijf ik zelf geen code.",
+  asOfLabel: "Stand van 6 december 2026",
+  statusLabels: {
+    live: "Live",
+    beta: "Beta",
+    intern: "Intern",
+    geparkeerd: "Geparkeerd",
+  },
+  groups: {
     audiolab: {
-      href: "/projects/audiolab",
-      title: "AudioLab.tools",
-      oneLiner:
-        "Onafhankelijk meetlab voor audio. 160 lenzen, elk met status en een marge waar die gemeten is. Zeven gratis labs in je browser, een gehoste API en een MCP-server voor je pipeline of AI-agent, in vier talen. Astro + React + Tailwind v4.",
-      tags: ["Astro", "Meetlab", "API + MCP", "DSP"],
-      status: "Live",
-      externalUrl: "https://audiolab.tools",
+      heading: "AudioLab.tools",
+      body: "Een onafhankelijk audiolab uit Eindhoven. Het meet wat een opname laat zien: loudness en true peak, clipping, ruis, uitval, de bandbreedte die echt in het bestand zit en hoe spraak een telefooncodec doorstaat. Elk resultaat komt met de regel waartegen het is getoetst en het getal.",
+    },
+    labs: {
+      heading: "Android-labs op Google Play",
+      body: "Losse meet-apps van AudioLab voor je telefoon.",
     },
     audiolaunch: {
-      href: "/projects/audiolaunch",
-      title: "AudioLaunch",
-      oneLiner:
-        "Mobiele muziekstudio (Studio) plus Resonara, een gamified wereld waarin je sound design leert spelenderwijs. Eigen native Rust audio-engine voor low-latency DSP op Android (NDK + JNI + React Native FFI). Acht jaar solo gebouwd, sinds kort in publieke open beta.",
-      tags: ["React Native", "Rust · eigen audio-engine", "Android NDK", "Mobile DAW"],
-      status: "Live · open beta",
-      externalUrl: "https://audio-launch.com",
+      heading: "Audio-Launch",
+      body: "Een mobiele muziekstudio, met Resonara: een spelwereld waarin je sound design leert.",
     },
-    captioncompass: {
-      href: "/projects/captioncompass",
-      title: "CaptionCompass",
-      oneLiner:
-        "Accessibility-app voor doven en slechthorende Android-gebruikers. Live captions altijd zichtbaar; richting-hint van de spreker verschijnt alleen als betrouwbaar. Kotlin + Jetpack Compose + stereo AAudio + GCC-PHAT DoA.",
-      tags: ["Android", "Kotlin", "Jetpack Compose", "Accessibility", "DSP"],
-      status: "MVP scaffold · Phase 1",
+    echo: {
+      heading: "Eigen agent",
+      body: "Wat ik zelf elke dag gebruik.",
     },
-    photoflow: {
-      href: "/projects/photoflow",
-      title: "PhotoFlow",
-      oneLiner:
-        "Van bewerkte foto naar online aanwezigheid binnen 30 seconden, voor professionele fotografen. Lightroom-plugin + Tauri-desktop + cloud-publishing-stack. Multi-agent architectuur (Vision / Copy / Publishing / Analytics).",
-      tags: ["Tauri", "Lightroom plugin", "Multi-agent", "Photography"],
-      status: "Pre-dev · vision locked",
-    },
-    familykart: {
-      href: "/projects/familykart",
-      title: "FamilyKart",
-      oneLiner:
-        "Mario Kart voor m'n kids. Eigen 3D-engine bovenop Three.js, AI-tegenstanders, powerups, chase-camera. Electron desktop-app. Side-project dat naast het serieuze werk loopt.",
-      tags: ["Electron", "Three.js", "3D", "Side-project"],
-      status: "In ontwikkeling",
+    games: {
+      heading: "Games",
+      body: "Kleine spellen, uitgebracht onder NR-tainment.",
     },
   },
-  stealth: {
-    label: "Stealth",
-    marginNote: "(onder NDA. op een call kan ik meer kwijt)",
-    method: {
-      category: "Stealth · methodiek",
-      status: "In toepassing · 2025-nu · NDA",
-      part1: "Een herbruikbare ",
-      redacted1: "launch-aanpak",
-      part2:
-        " voor indie- en stealth-products richting publieke release. Uitgekristalliseerd tijdens het bouwen en lanceren van AudioLaunch. ",
-      redacted2:
-        "Tools, sequencing, eigen content-pipeline, social-syndication.",
-      part3:
-        " In toepassing op het volgende project. Meer dan een lijstje tactieken, minder dan een publiek framework.",
+  apps: {
+    audiolabLabs:
+      "Zeven gratis checks die in je browser draaien. Je audio blijft op je eigen toestel.",
+    audiolabApi:
+      "Dezelfde metingen als gehoste API, met een gratis laag en betaalde pakketten.",
+    audiolabMcp:
+      "Een gehost MCP-endpoint, zodat een AI-agent AudioLab als tool kan gebruiken.",
+    audiolabNpm:
+      "De MCP-server als npm-pakket voor Claude, Cursor en andere clients.",
+    audiolabPypi: "Python-pakket voor de API, sinds 12 oktober 2026.",
+    audiolabLive: "Een live monitor op de opdrachtregel. Nog in beta.",
+    levellab: "Loudness-meter (LUFS). Op Google Play, er wordt actief aan gebouwd.",
+    roomlab: "Akoestiek en nagalm (RT60). Op Google Play, er wordt actief aan gebouwd.",
+    noiselab: "Geluidsniveaumeter. Op Google Play, er wordt actief aan gebouwd.",
+    tunelab: "Chromatische stemapp. Op Google Play, er wordt actief aan gebouwd.",
+    miclab: "Microfooncheck. Staat op Google Play, maar er wordt niet aan gebouwd.",
+    signallab: "Toongenerator. Staat op Google Play, maar er wordt niet aan gebouwd.",
+    skilllab: "Gehoortraining. Staat op Google Play, maar er wordt niet aan gebouwd.",
+    hearlab: "Hoorcheck voor audiologiepraktijken. Alleen in een interne test, niet gepubliceerd.",
+    audiolaunch:
+      "Open test op Google Play, iedereen kan meedoen. De website staat live.",
+    echo: "Leest mijn mail en LinkedIn door en zet antwoorden klaar. Verstuurt niets zonder mijn akkoord. Alleen voor mezelf.",
+    scalo: "Zangbereiktest. Open test op Google Play.",
+    sssst: "Interne test op Google Play.",
+    hitmaker: "Draait alleen lokaal, nog niet gepubliceerd.",
+  },
+  numbers: {
+    heading: "Gebruik en groei",
+    intro:
+      "Alleen cijfers uit echte bronnen, elk met bron en datum. Niets is geschat. Ook een klein cijfer staat er gewoon bij.",
+    partialNote: "* maand nog niet compleet",
+    sourceLabel: "Bron",
+    countedLabel: "Geteld op",
+    methodLabel: "Hoe geteld",
+    rows: {
+      audiolabAccounts: {
+        label: "AudioLab: nieuwe accounts per maand",
+        method:
+          "Aanmeldingen per kalendermaand in de accountdatabase. Onze twee eigen accounts zijn eruit gehaald. Een testaccount op een ander e-mailadres kan erin zijn blijven staan.",
+      },
+      audiolabApiExternal: {
+        label: "AudioLab API: analyses door externe accounts, laatste 30 dagen",
+        method:
+          "Minstens 60 analyses, van 16 externe accounts (6 november tot 6 december). Niet meegeteld: 194 analyses van onze eigen accounts en sleutels, ook sleutels die vanaf ons eigen IP-adres zijn aangemaakt, en 296 analyses via handmatig uitgegeven sleutels die we niet met zekerheid aan iemand kunnen toewijzen.",
+      },
+      audiolabLabSessions: {
+        label: "AudioLab browserlabs: bezoeken met een meetresultaat per maand",
+        method:
+          "Bezoeken waarin iemand een meting in de browser afrondde. Testaccounts zijn uitgesloten. Paginaweergaven en bezoekers tonen we niet: de site meet zonder cookies, dus die zijn niet betrouwbaar te tellen.",
+      },
+      labsInstalls: {
+        label: "Android-labs: nieuwe installaties per maand (alle acht labs samen)",
+        method:
+          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. November loopt tot en met 18 november. Op 18 november stonden de labs op 969 toestellen.",
+      },
+      audiolaunchInstalls: {
+        label: "Audio-Launch: nieuwe installaties per maand (open test)",
+        method:
+          "Nieuwe installaties per toestel uit de maandrapporten van Google Play. November loopt tot en met 18 november. Op 18 november stond de app op 271 toestellen.",
+      },
+      npmMcp: {
+        label: "npm: downloads van @audiolabtools/mcp-server per maand",
+        method:
+          "De downloadtelling van het npm-register. Dat zijn downloads, geen gebruikers: bots, mirrors, CI en onze eigen installaties tellen mee.",
+      },
+      pypi: {
+        label: "PyPI: downloads van audiolabtools per maand",
+        method:
+          "pypistats.org, zonder mirrors. Oktober begint op 12 oktober, de dag van de eerste release. Ook hier: downloads, geen gebruikers.",
+      },
     },
-    note: "Dit project kan ik op een call wel inhoudelijk doornemen. Klikt het, dan praten we verder onder MNDA.",
+    omitted:
+      "Bewust niet getoond: cijfers van de games (te klein, of alleen een interne test), van HearLab en ECHO (intern) en oudere retentiecijfers van Audio-Launch.",
   },
 };
 

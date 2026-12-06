@@ -1,17 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
-import { ProjectCard } from "@/components/ProjectCard";
-import { StealthCard } from "@/components/StealthCard";
-import {
-  SketchBox,
-  MarginNote,
-  SectionReveal,
-  Redacted,
-  ChalkDoodle,
-} from "@/components/sketch";
+import { SketchBox, MarginNote, SectionReveal, ChalkDoodle } from "@/components/sketch";
 import { type Locale } from "@/content/config";
 import { hasLocale, getDictionary } from "@/content/dictionaries";
+import { GROUPS, NUMBERS, type Status } from "@/content/status-data";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -30,6 +22,13 @@ export async function generateMetadata({
   };
 }
 
+const STATUS_STYLE: Record<Status, string> = {
+  live: "text-emerald-400 border-emerald-800",
+  beta: "text-cyan-400 border-cyan-800",
+  intern: "text-amber-400 border-amber-800",
+  geparkeerd: "text-zinc-400 border-zinc-700",
+};
+
 export default async function ProjectsPage({
   params,
 }: {
@@ -39,135 +38,110 @@ export default async function ProjectsPage({
   if (!hasLocale(lang)) notFound();
   const locale = lang as Locale;
   const t = await getDictionary(locale, "projects");
-  const p = (path: string) => `/${locale}${path}`;
-  const c = t.cards;
+
+  const month = new Intl.DateTimeFormat(locale, { month: "short", year: "numeric", timeZone: "UTC" });
+  const day = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const num = new Intl.NumberFormat(locale);
+  const periodLabel = (p: string) =>
+    p.includes("/")
+      ? p.split("/").map((d) => day.format(new Date(d))).join(" → ")
+      : month.format(new Date(`${p}-01`));
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-16 md:py-20">
       <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-50 mb-4">
         {t.h1}
       </h1>
-      <p className="text-zinc-400 mb-10">
-        {t.introBefore}
-        <a
-          href={p("/patterns")}
-          className="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-700 hover:decoration-cyan-400 transition-colors"
-        >
-          {t.introLinkLabel}
-        </a>
-        {t.introAfter}
-      </p>
+      <p className="text-zinc-400 mb-4">{t.intro}</p>
+      <p className="text-zinc-300 mb-2">{t.howBuilt}</p>
+      <p className="font-mono text-xs text-zinc-500 mb-12">{t.asOfLabel}</p>
 
-      <SectionReveal className="relative">
-        <SketchBox className="rounded-md" seed={11}>
-          <ProjectCard
-            href={p(c.echo.href)}
-            title={c.echo.title}
-            oneLiner={c.echo.oneLiner}
-            tags={c.echo.tags}
-            status={c.echo.status}
-          />
-        </SketchBox>
-      </SectionReveal>
+      {GROUPS.map((group, gi) => (
+        <SectionReveal key={group.key} className="mb-10" >
+          <section id={group.key}>
+            <h2 className="text-xl font-semibold tracking-tight text-zinc-100 mb-1">
+              {t.groups[group.key].heading}
+            </h2>
+            <p className="text-sm text-zinc-400 mb-4">{t.groups[group.key].body}</p>
+            <SketchBox className="rounded-md" seed={11 + gi * 6}>
+              <ul className="divide-y divide-zinc-800">
+                {group.apps.map((app) => (
+                  <li key={app.key} className="px-4 py-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <span className="font-medium text-zinc-100">
+                      {app.url ? (
+                        <a
+                          href={app.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-cyan-400 underline decoration-zinc-700 hover:decoration-cyan-400 transition-colors"
+                        >
+                          {app.name}
+                        </a>
+                      ) : (
+                        app.name
+                      )}
+                    </span>
+                    <span
+                      className={`text-[10px] font-mono uppercase tracking-widest border rounded px-1.5 py-0.5 ${STATUS_STYLE[app.status]}`}
+                    >
+                      {t.statusLabels[app.status]}
+                    </span>
+                    <span className="basis-full text-sm text-zinc-400">{t.apps[app.key]}</span>
+                  </li>
+                ))}
+              </ul>
+            </SketchBox>
+          </section>
+        </SectionReveal>
+      ))}
 
-      {/* Revenue-facing audio products promoted next to ECHO with the
-          same SketchBox treatment. */}
-      <SectionReveal className="mt-4">
-        <SketchBox className="rounded-md" seed={19}>
-          <ProjectCard
-            href={p(c.audiolaunch.href)}
-            title={c.audiolaunch.title}
-            oneLiner={c.audiolaunch.oneLiner}
-            tags={c.audiolaunch.tags}
-            status={c.audiolaunch.status}
-            externalUrl={c.audiolaunch.externalUrl}
-          />
-        </SketchBox>
-      </SectionReveal>
-
-      <SectionReveal className="mt-4">
-        <SketchBox className="rounded-md" seed={29}>
-          <ProjectCard
-            href={p(c.audiolab.href)}
-            title={c.audiolab.title}
-            oneLiner={c.audiolab.oneLiner}
-            tags={c.audiolab.tags}
-            status={c.audiolab.status}
-            externalUrl={c.audiolab.externalUrl}
-          />
-        </SketchBox>
-      </SectionReveal>
-
-      <SectionReveal className="mt-4">
-        <ProjectCard
-          href={p(c.therapyvault.href)}
-          title={c.therapyvault.title}
-          oneLiner={c.therapyvault.oneLiner}
-          tags={c.therapyvault.tags}
-          status={c.therapyvault.status}
-        />
-      </SectionReveal>
-
-      <SectionReveal className="mt-4">
-        <ProjectCard
-          href={p(c.captioncompass.href)}
-          title={c.captioncompass.title}
-          oneLiner={c.captioncompass.oneLiner}
-          tags={c.captioncompass.tags}
-          status={c.captioncompass.status}
-        />
-      </SectionReveal>
-
-      <SectionReveal className="mt-4">
-        <ProjectCard
-          href={p(c.photoflow.href)}
-          title={c.photoflow.title}
-          oneLiner={c.photoflow.oneLiner}
-          tags={c.photoflow.tags}
-          status={c.photoflow.status}
-        />
-      </SectionReveal>
-
-      <SectionReveal className="mt-4">
-        <ProjectCard
-          href={p(c.familykart.href)}
-          title={c.familykart.title}
-          oneLiner={c.familykart.oneLiner}
-          tags={c.familykart.tags}
-          status={c.familykart.status}
-        />
-      </SectionReveal>
-
-      {/* Divider before stealth section */}
       <div className="flex justify-center my-12 opacity-40">
         <ChalkDoodle type="divider" color="#52525b" />
       </div>
 
       <SectionReveal className="relative">
-        <h2 className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4 flex items-center gap-3">
-          <ChalkDoodle type="x-mark" className="opacity-60" />
-          {t.stealth.label}
-        </h2>
+        <section id="cijfers">
+          <h2 className="text-xl font-semibold tracking-tight text-zinc-100 mb-2">
+            {t.numbers.heading}
+          </h2>
+          <MarginNote position="right" rotate={-2}>
+            {t.numbers.partialNote}
+          </MarginNote>
+          <p className="text-sm text-zinc-400 mb-8">{t.numbers.intro}</p>
 
-        <MarginNote position="right" rotate={-2}>
-          {t.stealth.marginNote}
-        </MarginNote>
+          <div className="space-y-8">
+            {NUMBERS.map((row) => {
+              const words = t.numbers.rows[row.key];
+              const max = Math.max(...row.series.map((s) => s.value));
+              return (
+                <div key={row.key} className="border border-zinc-800 rounded-md p-4">
+                  <h3 className="text-sm font-medium text-zinc-100 mb-3">{words.label}</h3>
+                  <ul className="space-y-1 mb-3">
+                    {row.series.map((s) => (
+                      <li key={s.period} className="grid grid-cols-[7.5rem_1fr_3.5rem] sm:grid-cols-[11rem_1fr_4rem] items-center gap-3 font-mono text-xs">
+                        <span className="text-zinc-400">{periodLabel(s.period)}{s.partial ? " *" : ""}</span>
+                        <span className="h-2 rounded-sm bg-zinc-900 overflow-hidden" aria-hidden="true">
+                          <span
+                            className="block h-full bg-cyan-500/70"
+                            style={{ width: `${Math.max(2, (s.value / max) * 100)}%` }}
+                          />
+                        </span>
+                        <span className="text-right text-zinc-100 tabular-nums">{num.format(s.value)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <dl className="text-xs text-zinc-500 space-y-1">
+                    <div><dt className="inline font-mono">{t.numbers.sourceLabel}: </dt><dd className="inline">{row.source}</dd></div>
+                    <div><dt className="inline font-mono">{t.numbers.countedLabel}: </dt><dd className="inline">{day.format(new Date(row.asOf))}</dd></div>
+                    <div><dt className="inline font-mono">{t.numbers.methodLabel}: </dt><dd className="inline">{words.method}</dd></div>
+                  </dl>
+                </div>
+              );
+            })}
+          </div>
 
-        <StealthCard
-          category={t.stealth.method.category}
-          description={
-            <>
-              {t.stealth.method.part1}
-              <Redacted variant="wipe">{t.stealth.method.redacted1}</Redacted>
-              {t.stealth.method.part2}
-              <Redacted>{t.stealth.method.redacted2}</Redacted>
-              {t.stealth.method.part3}
-            </>
-          }
-          status={t.stealth.method.status}
-        />
-
-        <p className="mt-6 text-xs font-mono text-zinc-500">{t.stealth.note}</p>
+          <p className="mt-8 text-xs text-zinc-500">{t.numbers.omitted}</p>
+        </section>
       </SectionReveal>
     </div>
   );

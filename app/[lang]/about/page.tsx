@@ -74,7 +74,7 @@ export default async function AboutPage({
         <p className="text-zinc-400 leading-relaxed mb-10">
           {t.intro.p5Before}
           <a
-            href={p("/patterns")}
+            href={p("/projects")}
             className="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-700 hover:decoration-cyan-400 transition-colors"
           >
             {t.intro.p5LinkLabel}

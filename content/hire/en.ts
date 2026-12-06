@@ -4,29 +4,29 @@ const en: HireDict = {
   meta: {
     title: "Hire me",
     description:
-      "Freelance hire via sole proprietorship, 2-3 days/week, €110-130/hr. Agent systems, AI automation, audio/mobile, EU-compliant infra. Also open to a full-time role.",
+      "Freelance (ZZP) hire via sole proprietorship, 2-3 days/week, €110-130/hr. AI automation with agents and measuring speech and audio quality. Also open to a full-time role.",
   },
   h1: "Hire me",
   availability: "Available · 2-3 days per week · open to full-time",
   what: {
     heading: "What I do for clients",
-    lead: "Technical work where the team is small, or where the team is basically just you. The shape I work best in:",
+    lead: "Work where the team is small, or where the team is basically just you. I build with an AI coding assistant (Claude Code): I decide what gets built, read and test what comes back and make sure it works. Without that assistant I don't write code myself. What I help you with:",
     bullets: [
       {
-        strong: "Setting up or extending agent systems.",
-        body: "Tool dispatch, the agentskills.io pattern, vault-backed memory, Claude tooling that actually stays maintainable.",
+        strong: "Automating a process with AI agents.",
+        body: "Email, leads, reports, integrations via MCP. Set up so a person approves before anything goes out.",
       },
       {
-        strong: "AI automation.",
-        body: "Internal tooling, integrations, ERP extensions, agent-augmented ops. Python-first.",
+        strong: "Claude Code in your team.",
+        body: "Showing how to build with a coding assistant, what you do and don't leave to it and how you check what comes back.",
       },
       {
-        strong: "Real-time audio and mobile.",
-        body: "Rust audio engines with FFI, cross-platform Android (NDK), React Native with payment flows. Ten-plus years as an audio producer, so I also get what a musician or producer expects on the UI side.",
+        strong: "Measuring speech and audio quality.",
+        body: "For voice agents, call centers and podcasts: loudness, clipping, noise, dropouts and what a phone codec does to speech. With AudioLab.tools, and with more than ten years of music production as my ear.",
       },
       {
-        strong: "EU-compliant infrastructure.",
-        body: "Supabase EU, Sentry EU, processing-register discipline, DPA practice.",
+        strong: "Explaining tech.",
+        body: "To people who aren't technical. I learned that in years of IT and cloud support.",
       },
     ],
   },
@@ -45,19 +45,19 @@ const en: HireDict = {
       },
       {
         label: "Engagement model",
-        body: "Freelance hire via my sole proprietorship. NL invoices with VAT. I'm also open to a full-time role at the right team.",
+        body: "Freelance (ZZP) hire via my sole proprietorship. NL invoices with VAT. I'm also open to a full-time role at the right team.",
       },
       {
         label: "Location",
-        body: "Remote-preferred from Eindhoven. All of the Netherlands reachable for a kickoff or a critical review.",
+        body: "Remote from Eindhoven, or on-site in the region.",
       },
       {
-        label: "Stack",
-        body: "Python, Rust, TypeScript, React Native, agentskills.io stack (OpenClaw-compatible · multi-model: Claude / Perplexity / ChatGPT / local), Supabase, Stripe.",
+        label: "How I build",
+        body: "With Claude Code. I decide what gets built, read and test what comes back. Without that assistant I don't write code myself.",
       },
       {
         label: "What I don't do",
-        body: "Pure consulting without building. Generic CMS builds.",
+        body: "Jobs where you're looking for someone who writes code on their own, without an assistant. Generic CMS builds.",
       },
     ],
   },

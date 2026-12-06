@@ -6,7 +6,7 @@
 export type Faq = { q: string; a: string };
 
 export type ProjectCardContent = {
-  href: string; // path WITHOUT locale prefix, e.g. "/projects/echo"
+  href: string; // path WITHOUT locale prefix, e.g. "/projects#audiolab"
   title: string;
   oneLiner: string;
   tags: string[];
@@ -24,12 +24,12 @@ export type HomeDict = {
   hero: {
     availability: string;
     // headline is split around inline <SketchUnderline>/<ChalkDoodle> markup
-    headlineLead: string; // "Solo dev met "
+    headlineLead: string; // "AI-automatisering met "
     headlineUnderline: string; // "audio-achtergrond"
     headlineAfterDoodle: string; // ". " (punctuation between doodle and accents)
     headlineAccent1: string; // "Agent-systemen"
     headlineMid: string; // ", "
-    headlineAccent2: string; // "real-time audio"
+    headlineAccent2: string; // "meten"
     headlineTail: string; // ", en de techniek eronder."
     intro: string;
     ctaPrimary: string;
@@ -39,55 +39,14 @@ export type HomeDict = {
   work: {
     heading: string;
     marginNote: string;
-    ndaNote: string;
+    statusLink: string; // link naar /projects (status + cijfers)
   };
   projects: {
-    echo: ProjectCardContent;
-    therapyvault: ProjectCardContent;
     audiolab: ProjectCardContent;
+    labs: ProjectCardContent;
     audiolaunch: ProjectCardContent;
-    captioncompass: ProjectCardContent;
-    photoflow: ProjectCardContent;
-    familykart: ProjectCardContent;
-  };
-  stealth: {
-    label: string;
-    // each stealth card has plain-text fragments around <Redacted> markup
-    method: {
-      category: string;
-      status: string;
-      part1: string;
-      redacted1: string;
-      part2: string;
-      redacted2: string;
-      part3: string;
-    };
-  };
-  patterns: {
-    heading: string;
-    marginNote: string;
-    intro: string;
-    links: { href: string; label: string }[];
-    allLink: string;
-  };
-  /**
-   * "Recent writing" — 2–3 real patterns surfaced on the home page with their
-   * real publish dates. Drives both the visible section and the home ItemList
-   * JSON-LD (each item → TechArticle ref with headline + datePublished +
-   * author #nathan). href is locale-less; datePublished is ISO (YYYY-MM-DD).
-   */
-  writing: {
-    heading: string;
-    marginNote: string;
-    intro: string;
-    items: {
-      href: string;
-      headline: string;
-      summary: string;
-      datePublished: string;
-      dateLabel: string;
-    }[];
-    allLink: string;
+    echo: ProjectCardContent;
+    games: ProjectCardContent;
   };
   bring: {
     heading: string;

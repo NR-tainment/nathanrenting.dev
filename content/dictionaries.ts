@@ -7,7 +7,6 @@ import type { AboutDict } from "@/content/about/types";
 import type { DienstenDict } from "@/content/diensten/types";
 import type { AiAgentsDict } from "@/content/ai-agents/types";
 import type { HireDict } from "@/content/hire/types";
-import type { PatternsDict } from "@/content/patterns/types";
 import type { ProjectsDict } from "@/content/projects/types";
 
 export type { Locale };
@@ -64,12 +63,6 @@ const loaders = {
     de: () => import("@/content/hire/de").then((m) => m.default),
     fr: () => import("@/content/hire/fr").then((m) => m.default),
   },
-  patterns: {
-    nl: () => import("@/content/patterns/nl").then((m) => m.default),
-    en: () => import("@/content/patterns/en").then((m) => m.default),
-    de: () => import("@/content/patterns/de").then((m) => m.default),
-    fr: () => import("@/content/patterns/fr").then((m) => m.default),
-  },
   projects: {
     nl: () => import("@/content/projects/nl").then((m) => m.default),
     en: () => import("@/content/projects/en").then((m) => m.default),
@@ -87,7 +80,6 @@ type NamespaceType = {
   diensten: DienstenDict;
   aiAgents: AiAgentsDict;
   hire: HireDict;
-  patterns: PatternsDict;
   projects: ProjectsDict;
 };
 

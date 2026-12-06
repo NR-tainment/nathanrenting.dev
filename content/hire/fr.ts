@@ -2,31 +2,31 @@ import type { HireDict } from "./types";
 
 const fr: HireDict = {
   meta: {
-    title: "Travaillons ensemble",
+    title: "Engage-moi",
     description:
-      "Mission en freelance via entreprise individuelle, 2-3 jours par semaine, 110-130 €/h. Systèmes d'agents, automatisation IA, audio/mobile, infra conforme UE. Aussi disponible pour un poste à temps plein.",
+      "Mission en freelance via entreprise individuelle, 2-3 jours par semaine, 110-130 €/h. Automatisation IA avec des agents et mesure de la qualité de la voix et de l'audio. Aussi ouvert à un poste à temps plein.",
   },
-  h1: "Travaillons ensemble",
-  availability: "Disponible · 2-3 jours par semaine · ou à temps plein",
+  h1: "Engage-moi",
+  availability: "Disponible · 2-3 jours par semaine · ouvert à un temps plein",
   what: {
     heading: "Ce que je fais pour mes clients",
-    lead: "Des missions techniques où l'équipe est réduite, ou où l'équipe, c'est en fait juste toi. La forme dans laquelle je travaille le mieux :",
+    lead: "Des missions où l'équipe est réduite, ou où l'équipe, c'est en fait juste toi. Je construis avec un assistant de code IA (Claude Code) : je décide de ce qui est construit, je lis et teste ce qui en ressort et je fais en sorte que ça marche. Sans cet assistant, je n'écris pas de code moi-même. Ce sur quoi je peux t'aider :",
     bullets: [
       {
-        strong: "Mettre en place ou étendre des systèmes d'agents.",
-        body: "Dispatch d'outils, le pattern agentskills.io, mémoire adossée à un vault, du tooling Claude qui reste vraiment maintenable.",
+        strong: "Automatiser un processus avec des agents IA.",
+        body: "Mails, leads, rapports, connexions via MCP. Conçu pour qu'un humain donne son accord avant que quoi que ce soit ne parte.",
       },
       {
-        strong: "Automatisation IA.",
-        body: "Outils internes, intégrations, extensions ERP, ops augmentées par les agents. Python d'abord.",
+        strong: "Claude Code dans ton équipe.",
+        body: "Montrer comment construire avec un assistant de code, ce que tu peux lui confier ou non, et comment vérifier ce qui en ressort.",
       },
       {
-        strong: "Audio temps réel et mobile.",
-        body: "Moteurs audio en Rust avec FFI, Android multiplateforme (NDK), React Native avec flux de paiement. Plus de dix ans d'expérience comme producteur audio, donc je comprends aussi ce qu'un musicien ou un producteur attend côté UI.",
+        strong: "Mesurer la qualité de la voix et de l'audio.",
+        body: "Pour les agents vocaux, les centres d'appels et les podcasts : loudness, écrêtage, bruit, coupures et ce qu'un codec téléphonique fait à la voix. Avec AudioLab.tools, et avec l'oreille de plus de dix ans de production musicale.",
       },
       {
-        strong: "Infrastructure conforme UE.",
-        body: "Supabase EU, Sentry EU, rigueur sur le registre des traitements, pratique des DPA.",
+        strong: "Expliquer la technique.",
+        body: "À des gens qui ne sont pas techniciens. Je l'ai appris pendant des années de support IT et cloud.",
       },
     ],
   },
@@ -45,19 +45,19 @@ const fr: HireDict = {
       },
       {
         label: "Forme de la mission",
-        body: "Mission en freelance via mon entreprise individuelle. Factures NL avec TVA. Je suis aussi disponible pour un poste à temps plein dans la bonne équipe.",
+        body: "Mission en freelance via mon entreprise individuelle. Factures NL avec TVA. Je suis aussi ouvert à un poste à temps plein dans la bonne équipe.",
       },
       {
         label: "Localisation",
-        body: "Remote de préférence depuis Eindhoven. Joignable dans toute la NL pour un kickoff ou une revue critique.",
+        body: "En remote depuis Eindhoven, ou sur site dans la région.",
       },
       {
-        label: "Stack",
-        body: "Python, Rust, TypeScript, React Native, stack agentskills.io (compatible OpenClaw · multi-modèle : Claude / Perplexity / ChatGPT / local), Supabase, Stripe.",
+        label: "Comment je construis",
+        body: "Avec Claude Code. Je décide de ce qui est construit, je lis et teste ce qui en ressort. Sans cet assistant, je n'écris pas de code moi-même.",
       },
       {
         label: "Ce que je ne fais pas",
-        body: "Du conseil pur sans construire. La création de CMS génériques.",
+        body: "Les missions où tu cherches quelqu'un qui écrit du code lui-même, sans assistant. La création de CMS génériques.",
       },
     ],
   },
