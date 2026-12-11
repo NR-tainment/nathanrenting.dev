@@ -24,7 +24,6 @@ export type AppKey =
   | "miclab"
   | "signallab"
   | "skilllab"
-  | "hearlab"
   | "audiolaunch"
   | "echo"
   | "sssst"
@@ -57,7 +56,6 @@ export const GROUPS: { key: "audiolab" | "labs" | "audiolaunch" | "echo" | "game
       { key: "miclab", name: "MicLab", status: "geparkeerd", url: play("tools.audiolab.miclab") },
       { key: "signallab", name: "SignalLab", status: "geparkeerd", url: play("tools.audiolab.signallab") },
       { key: "skilllab", name: "SkillLab", status: "geparkeerd", url: play("tools.audiolab.skilllab") },
-      { key: "hearlab", name: "HearLab", status: "intern" },
     ],
   },
   {
