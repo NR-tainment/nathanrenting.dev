@@ -58,7 +58,6 @@ const de: ProjectsDict = {
     miclab: "Mikrofon-Check. Auf Google Play, wird aber nicht weiterentwickelt.",
     signallab: "Tongenerator. Auf Google Play, wird aber nicht weiterentwickelt.",
     skilllab: "Gehörtraining. Auf Google Play, wird aber nicht weiterentwickelt.",
-    hearlab: "Hörtest für audiologische Praxen. Nur in einem internen Test, nicht veröffentlicht.",
     audiolaunch:
       "Offener Test auf Google Play, jeder kann mitmachen. Die Website ist live.",
     echo: "Liest meine Mails und LinkedIn und bereitet Antworten vor. Verschickt nichts ohne meine Freigabe. Nur für mich.",
@@ -91,7 +90,7 @@ const de: ProjectsDict = {
           "Besuche, bei denen jemand eine Messung im Browser abgeschlossen hat. Testaccounts sind ausgeschlossen. Seitenaufrufe und Besucher zeigen wir nicht: Die Seite misst ohne Cookies, deshalb lassen sie sich nicht zuverlässig zählen.",
       },
       labsInstalls: {
-        label: "Android-Labs: neue Installationen pro Monat (alle acht Labs zusammen)",
+        label: "Android-Labs: neue Installationen pro Monat (alle Labs zusammen)",
         method:
           "Neue Installationen pro Gerät aus den Monatsberichten von Google Play. Am 2. Dezember waren die Labs auf 1.243 Geräten installiert.",
       },
@@ -112,7 +111,7 @@ const de: ProjectsDict = {
       },
     },
     omitted:
-      "Bewusst nicht gezeigt: Zahlen der Spiele (noch zu klein), von HearLab und ECHO (intern) und ältere Retention-Zahlen von Audio-Launch.",
+      "Bewusst nicht gezeigt: Zahlen der Spiele (noch zu klein), von ECHO (intern) und ältere Retention-Zahlen von Audio-Launch.",
   },
 };
 

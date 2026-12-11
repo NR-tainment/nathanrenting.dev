@@ -24,7 +24,6 @@ export type AppKey =
   | "miclab"
   | "signallab"
   | "skilllab"
-  | "hearlab"
   | "audiolaunch"
   | "echo"
   | "sssst"
@@ -57,7 +56,6 @@ export const GROUPS: { key: "audiolab" | "labs" | "audiolaunch" | "echo" | "game
       { key: "miclab", name: "MicLab", status: "geparkeerd", url: play("tools.audiolab.miclab") },
       { key: "signallab", name: "SignalLab", status: "geparkeerd", url: play("tools.audiolab.signallab") },
       { key: "skilllab", name: "SkillLab", status: "geparkeerd", url: play("tools.audiolab.skilllab") },
-      { key: "hearlab", name: "HearLab", status: "intern" },
     ],
   },
   {
@@ -99,13 +97,14 @@ export const NUMBERS: NumberRow[] = [
   {
     key: "audiolabAccounts",
     source: "Supabase (AudioLab)",
-    asOf: "2026-12-06",
+    asOf: "2026-12-10",
     series: [
       { period: "2026-07", value: 7 },
       { period: "2026-08", value: 16 },
       { period: "2026-09", value: 16 },
       { period: "2026-10", value: 21 },
       { period: "2026-11", value: 28 },
+      { period: "2026-12", value: 7, partial: true },
     ],
   },
   {
@@ -152,22 +151,24 @@ export const NUMBERS: NumberRow[] = [
   {
     key: "npmMcp",
     source: "npm",
-    asOf: "2026-12-05",
+    asOf: "2026-12-09",
     series: [
       { period: "2026-07", value: 796 },
       { period: "2026-08", value: 608 },
       { period: "2026-09", value: 659 },
       { period: "2026-10", value: 1227 },
       { period: "2026-11", value: 1570 },
+      { period: "2026-12", value: 357, partial: true },
     ],
   },
   {
     key: "pypi",
     source: "PyPI (pypistats.org)",
-    asOf: "2026-12-05",
+    asOf: "2026-12-09",
     series: [
       { period: "2026-10", value: 139, partial: true },
       { period: "2026-11", value: 273 },
+      { period: "2026-12", value: 33, partial: true },
     ],
   },
 ];
